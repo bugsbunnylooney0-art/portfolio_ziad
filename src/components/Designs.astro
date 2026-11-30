@@ -1,0 +1,129 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import { getDesigns } from '../lib/projects';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const designs = await getDesigns();
+---
+
+<section id="designs" class="bg-ink-2 relative scroll-mt-20 overflow-hidden" data-designs>
+  <div class="flex min-h-svh flex-col justify-center py-24 md:h-svh md:py-0" data-designs-pin>
+    <div class="container-x mb-10 flex items-end justify-between gap-6 md:mb-12">
+      <div>
+        <p class="eyebrow mb-4" data-reveal>{t('designs.eyebrow')}</p>
+        <h2 class="display text-6xl sm:text-8xl" data-split>{t('designs.title')}</h2>
+      </div>
+      <p class="text-mute hidden max-w-xs text-sm md:block" data-reveal>{t('designs.hint')}</p>
+    </div>
+
+    <ul
+      data-designs-track
+      class="flex snap-x snap-mandatory items-end gap-4 overflow-x-auto px-4 pb-4 sm:gap-6 sm:px-8 md:px-12 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&.is-pinned]:snap-none [&.is-pinned]:overflow-visible [&.is-pinned]:pb-0"
+    >
+      {
+        designs.map((d, i) => (
+          <li class="shrink-0 snap-center" data-design>
+            <a
+              href={d.image.large}
+              data-cursor="view"
+              data-lb="designs"
+              data-lb-kind="image"
+              data-lb-src={d.image.large}
+              data-lb-title={d.data.title[lang]}
+              data-lb-meta={`${d.data.client[lang]} · ${t(`type.${d.data.type}`)} · ${d.data.year}`}
+              data-lb-ratio={d.image.ratio}
+              class="group block"
+            >
+              <div
+                class="bg-ink-3 relative h-[52vh] overflow-hidden rounded-lg md:h-[56vh]"
+                style={`aspect-ratio:${d.image.ratio}`}
+              >
+                <img
+                  src={d.image.small}
+                  alt={`${d.data.title[lang]} — ${d.data.client[lang]}`}
+                  width={d.image.width}
+                  height={d.image.height}
+                  loading={i < 4 ? 'eager' : 'lazy'}
+                  decoding="async"
+                  data-parallax
+                  class="size-full scale-110 object-cover transition-[filter] duration-500 group-hover:brightness-110"
+                />
+                <span class="bg-ink/60 absolute top-3 rounded-full px-2.5 py-1 font-mono text-[11px] backdrop-blur start-3">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+              </div>
+              <div class="mt-3 flex max-w-[80vw] items-baseline justify-between gap-4 md:max-w-none">
+                <p class="truncate text-sm font-semibold">{d.data.title[lang]}</p>
+                <p class="text-mute shrink-0 text-xs">{t(`type.${d.data.type}`)}</p>
+              </div>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="container-x mt-8 hidden md:block" aria-hidden="true">
+      <div class="bg-line h-px w-full overflow-hidden">
+        <div class="bg-accent h-full w-full origin-left scale-x-0 rtl:origin-right" data-designs-progress></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+  gsap.registerPlugin(ScrollTrigger);
+
+  const section = document.querySelector<HTMLElement>('[data-designs]')!;
+  const pin = section.querySelector<HTMLElement>('[data-designs-pin]')!;
+  const track = section.querySelector<HTMLElement>('[data-designs-track]')!;
+  const progress = section.querySelector<HTMLElement>('[data-designs-progress]')!;
+  const rtl = document.documentElement.dir === 'rtl';
+
+  // Desktop: vertical scroll drives the gallery sideways.
+  const mm = gsap.matchMedia();
+  // Otherwise (phones, reduced motion) it stays a normal swipeable row.
+  mm.add('(min-width: 768px) and (prefers-reduced-motion: no-preference)', () => {
+    track.classList.add('is-pinned');
+    track.scrollLeft = 0;
+    const distance = () => Math.max(0, track.scrollWidth - window.innerWidth);
+    const tween = gsap.to(track, {
+      x: () => (rtl ? distance() : -distance()),
+      ease: 'none',
+      scrollTrigger: {
+        trigger: section,
+        pin,
+        start: 'top top',
+        end: () => `+=${distance()}`,
+        scrub: 1,
+        invalidateOnRefresh: true,
+        anticipatePin: 1,
+        onUpdate: (self) => gsap.set(progress, { scaleX: self.progress }),
+      },
+    });
+    // Each image drifts inside its frame for depth.
+    section.querySelectorAll<HTMLElement>('[data-parallax]').forEach((img) => {
+      gsap.fromTo(
+        img,
+        { xPercent: rtl ? -6 : 6 },
+        {
+          xPercent: rtl ? 6 : -6,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: img.closest('[data-design]'),
+            containerAnimation: tween,
+            start: 'left right',
+            end: 'right left',
+            scrub: true,
+          },
+        },
+      );
+    });
+    return () => track.classList.remove('is-pinned');
+  });
+</script>

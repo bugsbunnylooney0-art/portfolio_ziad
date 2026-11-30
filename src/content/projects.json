@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "eramex-gta-mission",
+    "title": {
+      "en": "Mission Loading",
+      "ar": "جاري تحميل المهمة"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Concept, motion design, edit",
+      "ar": "الفكرة، موشن جرافيك، مونتاج"
+    },
+    "summary": {
+      "en": "A delivery told like an open-world game mission, complete with HUD, map and timer.",
+      "ar": "توصيلة شحنة تُروى كأنها مهمة في لعبة عالم مفتوح، بواجهة اللعبة والخريطة والمؤقت."
+    },
+    "description": {
+      "en": "A game-inspired social piece for Eram Ex: the driver gets a mission, the clock starts, and the shipment has to make it across the city. Game UI, sound design and pacing borrowed from open-world games make a logistics service feel like an adventure.",
+      "ar": "محتوى سوشيال مستوحى من الألعاب لإيرام إكس: السائق يستلم مهمة، يبدأ العدّ، ولازم توصل الشحنة عبر المدينة. واجهة اللعبة وتصميم الصوت والإيقاع المستوحى من ألعاب العالم المفتوح تجعل خدمة الشحن تبدو كمغامرة."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Premiere Pro",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-gta-mission"
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "id": "erammedia-cube-journey",
+    "title": {
+      "en": "Cube Journey",
+      "ar": "رحلة المكعّب"
+    },
+    "client": {
+      "en": "Eram Media",
+      "ar": "إيرام ميديا"
+    },
+    "role": {
+      "en": "Art direction, 3D-style animation",
+      "ar": "إدارة فنية، تحريك بأسلوب ثلاثي الأبعاد"
+    },
+    "summary": {
+      "en": "An isometric board-game world where a cube travels from landmark to landmark.",
+      "ar": "عالم لعبة لوحية بمنظور أيزومتري يتنقّل فيه المكعّب بين المعالم."
+    },
+    "description": {
+      "en": "A playful isometric journey for Eram Media. Each roll of the cube lands on a new landmark, turning the brand's reach across markets into a game board you want to keep watching.",
+      "ar": "رحلة أيزومترية مرحة لإيرام ميديا. كل رمية للمكعّب تهبط على معلم جديد، فيتحوّل انتشار العلامة بين الأسواق إلى لوحة لعب تريد متابعتها حتى النهاية."
+    },
+    "category": "animation",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "erammedia-cube-journey"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "id": "eramex-cross-section",
+    "title": {
+      "en": "Cross-Section",
+      "ar": "مقطع عرضي"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Concept, animation, compositing",
+      "ar": "الفكرة، تحريك، كومبوزيتنج"
+    },
+    "summary": {
+      "en": "A building sliced open, floor by floor, to show a move from start to finish.",
+      "ar": "مبنى مفتوح بمقطع عرضي، طابقًا بعد طابق، لإظهار عملية النقل من البداية للنهاية."
+    },
+    "description": {
+      "en": "Instead of explaining the moving service, this piece shows it: a cross-section of a building where every floor reveals the next step, from packing to delivery.",
+      "ar": "بدل شرح خدمة النقل، يعرضها هذا الفيديو: مقطع عرضي لمبنى يكشف كل طابق فيه خطوة جديدة، من التغليف حتى التسليم."
+    },
+    "category": "animation",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-cross-section"
+    },
+    "featured": true,
+    "order": 3
+  },
+  {
+    "id": "eramgroup-new-year-2027",
+    "title": {
+      "en": "New Year 2027",
+      "ar": "العام الجديد ٢٠٢٧"
+    },
+    "client": {
+      "en": "Eram Group",
+      "ar": "مجموعة إيرام"
+    },
+    "role": {
+      "en": "Kinetic typography, motion design",
+      "ar": "تحريك نصوص، موشن جرافيك"
+    },
+    "summary": {
+      "en": "Old ways go in the bin: a kinetic-type countdown into the new year.",
+      "ar": "الطرق القديمة إلى سلة المهملات: عدّ تنازلي بتحريك النصوص نحو العام الجديد."
+    },
+    "description": {
+      "en": "A new-year message for Eram Group built on bold kinetic typography and a simple metaphor: leave the old ways behind and start the year with a sharper plan.",
+      "ar": "رسالة العام الجديد لمجموعة إيرام مبنية على تحريك نصوص جريء وفكرة بسيطة: اترك الطرق القديمة وابدأ العام بخطة أوضح."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramgroup-new-year-2027"
+    },
+    "featured": true,
+    "order": 4
+  },
+  {
+    "id": "eramex-eid",
+    "title": {
+      "en": "Eid Journey",
+      "ar": "رحلة العيد"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Illustration, 2D animation",
+      "ar": "رسم، تحريك ثنائي الأبعاد"
+    },
+    "summary": {
+      "en": "A hand-illustrated Eid greeting following a driver on the road home.",
+      "ar": "تهنئة عيد مرسومة يدويًا تتبع سائقًا في طريقه إلى البيت."
+    },
+    "description": {
+      "en": "An illustrated 2D animation for Eid: textured, warm and cinematic, following the people who keep deliveries moving during the holiday.",
+      "ar": "تحريك ثنائي الأبعاد مرسوم لعيد: بملمس دافئ وروح سينمائية، يتبع الأشخاص الذين يحافظون على حركة الشحنات خلال العيد."
+    },
+    "category": "animation",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-eid"
+    },
+    "featured": true,
+    "order": 5
+  },
+  {
+    "id": "homeservice-gta-mission",
+    "title": {
+      "en": "Mission: Clean House",
+      "ar": "مهمة: بيت نظيف"
+    },
+    "client": {
+      "en": "Home Service",
+      "ar": "هوم سيرفس"
+    },
+    "role": {
+      "en": "Edit, motion graphics, sound design",
+      "ar": "مونتاج، موشن جرافيك، تصميم صوت"
+    },
+    "summary": {
+      "en": "The Home Service team suits up like a game squad for their next mission.",
+      "ar": "فريق هوم سيرفس يستعد كفريق لعبة لمهمته القادمة."
+    },
+    "description": {
+      "en": "Live-action footage of the real team, cut and graded like a game cutscene, with HUD elements and punchy sound design to make a cleaning service feel heroic.",
+      "ar": "لقطات حقيقية للفريق، بمونتاج وتلوين كمشهد سينمائي في لعبة، مع عناصر واجهة اللعبة وتصميم صوت قوي يجعل خدمة التنظيف تبدو بطولية."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "homeservice-gta-mission"
+    },
+    "featured": true,
+    "order": 6
+  },
+  {
+    "id": "eramex-game",
+    "title": {
+      "en": "Satisfaction Meter",
+      "ar": "مؤشر الرضا"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Concept, pixel-style animation",
+      "ar": "الفكرة، تحريك بأسلوب ألعاب الفيديو"
+    },
+    "summary": {
+      "en": "A retro split-screen game: customer satisfaction with Eram Ex vs. everyone else.",
+      "ar": "لعبة قديمة بشاشة مقسومة: رضا العملاء مع إيرام إكس مقابل الآخرين."
+    },
+    "description": {
+      "en": "Two lanes, two delivery trucks, two satisfaction bars. A retro game look makes the comparison instantly readable, even with the sound off.",
+      "ar": "مساران، شاحنتان، ومؤشّرا رضا. أسلوب الألعاب القديمة يجعل المقارنة مفهومة فورًا حتى بدون صوت."
+    },
+    "category": "animation",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-game"
+    },
+    "order": 7
+  },
+  {
+    "id": "tbm-shapes-motion",
+    "title": {
+      "en": "Shapes in Motion",
+      "ar": "أشكال متحركة"
+    },
+    "client": {
+      "en": "TBM",
+      "ar": "تي بي إم"
+    },
+    "role": {
+      "en": "Motion system, animation",
+      "ar": "نظام حركة، تحريك"
+    },
+    "summary": {
+      "en": "A graphic motion language built from the brand's core shapes.",
+      "ar": "لغة حركة جرافيكية مبنية على الأشكال الأساسية للعلامة."
+    },
+    "description": {
+      "en": "An exploration of how TBM's shapes move, snap and transform, giving the brand a recognisable rhythm across every video.",
+      "ar": "استكشاف لطريقة تحرّك أشكال تي بي إم وتحوّلها، لتمنح العلامة إيقاعًا مميزًا في كل فيديو."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "tbm-shapes-motion"
+    },
+    "order": 8
+  },
+  {
+    "id": "eramex-national-day",
+    "title": {
+      "en": "Saudi National Day",
+      "ar": "اليوم الوطني السعودي"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Illustration, motion design",
+      "ar": "رسم، موشن جرافيك"
+    },
+    "summary": {
+      "en": "Riyadh's skyline woven from Sadu patterns for Saudi National Day.",
+      "ar": "أفق الرياض منسوجًا من نقوش السدو لليوم الوطني السعودي."
+    },
+    "description": {
+      "en": "A National Day piece that blends traditional Sadu weaving with the modern skyline, animated thread by thread.",
+      "ar": "عمل لليوم الوطني يمزج نقوش السدو التقليدية مع الأفق الحديث، متحرّكًا خيطًا بعد خيط."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-national-day"
+    },
+    "order": 9
+  },
+  {
+    "id": "eramex-window-to-window",
+    "title": {
+      "en": "Window to Window",
+      "ar": "من شبّاك لشبّاك"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Edit, compositing",
+      "ar": "مونتاج، كومبوزيتنج"
+    },
+    "summary": {
+      "en": "One continuous move across a building facade, from one home to the next.",
+      "ar": "حركة واحدة متصلة عبر واجهة مبنى، من بيت إلى آخر."
+    },
+    "description": {
+      "en": "Composited live-action footage that glides window to window, telling the story of a move without a single cut.",
+      "ar": "لقطات حقيقية مركّبة تنتقل من نافذة إلى أخرى، تحكي قصة النقل بدون قطع واحد."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Premiere Pro"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-window-to-window"
+    },
+    "order": 10
+  },
+  {
+    "id": "erammedia-grunge-intro",
+    "title": {
+      "en": "Grunge Intro",
+      "ar": "مقدمة جرانج"
+    },
+    "client": {
+      "en": "Eram Media",
+      "ar": "إيرام ميديا"
+    },
+    "role": {
+      "en": "Design, motion, sound",
+      "ar": "تصميم، موشن، صوت"
+    },
+    "summary": {
+      "en": "A raw, mixed-media collage intro with paper textures and archival frames.",
+      "ar": "مقدمة كولاج خام بخامات ورقية ولقطات أرشيفية."
+    },
+    "description": {
+      "en": "Torn paper, film frames and stop-motion timing give this intro a hand-made, editorial feel.",
+      "ar": "ورق ممزق وكادرات أفلام وإيقاع ستوب موشن يمنح هذه المقدمة إحساسًا يدويًا وتحريريًا."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "erammedia-grunge-intro"
+    },
+    "order": 11
+  },
+  {
+    "id": "eramgroup-brands",
+    "title": {
+      "en": "Others Lead With Emotion",
+      "ar": "غيرنا يقود بالعاطفة"
+    },
+    "client": {
+      "en": "Eram Group",
+      "ar": "مجموعة إيرام"
+    },
+    "role": {
+      "en": "Kinetic typography, motion design",
+      "ar": "تحريك نصوص، موشن جرافيك"
+    },
+    "summary": {
+      "en": "Bold kinetic type on a blueprint grid: how Eram Group's brands lead differently.",
+      "ar": "نصوص متحركة جريئة على شبكة مخطط: كيف تقود علامات مجموعة إيرام بطريقة مختلفة."
+    },
+    "description": {
+      "en": "Sticker-style labels, a blueprint grid and punchy type rhythm turn a positioning statement into a piece people stop for.",
+      "ar": "ملصقات وشبكة مخطط وإيقاع نصوص قوي تحوّل رسالة التموضع إلى محتوى يوقف المتابع."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramgroup-brands"
+    },
+    "order": 12
+  },
+  {
+    "id": "eramex-cities-routes",
+    "title": {
+      "en": "Cities & Routes",
+      "ar": "مدن ومسارات"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Motion design, UI animation, edit",
+      "ar": "موشن جرافيك، تحريك واجهات، مونتاج"
+    },
+    "summary": {
+      "en": "App UI and road footage come together to show deliveries across the kingdom.",
+      "ar": "واجهة التطبيق ولقطات الطريق تجتمع لتُظهر الشحن عبر المملكة."
+    },
+    "description": {
+      "en": "Animated app screens blend into real trucking footage to show how Eram Ex connects cities.",
+      "ar": "شاشات تطبيق متحركة تندمج مع لقطات شاحنات حقيقية لتُظهر كيف تربط إيرام إكس بين المدن."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Premiere Pro"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-cities-routes"
+    },
+    "order": 13
+  },
+  {
+    "id": "eurotec-saviola",
+    "title": {
+      "en": "Eurotec × Saviola",
+      "ar": "يوروتك × سافيولا"
+    },
+    "client": {
+      "en": "Eurotec",
+      "ar": "يوروتك"
+    },
+    "role": {
+      "en": "Edit, motion graphics",
+      "ar": "مونتاج، موشن جرافيك"
+    },
+    "summary": {
+      "en": "A calm, premium product film for Saviola surfaces.",
+      "ar": "فيلم منتج هادئ وفاخر لأسطح سافيولا."
+    },
+    "description": {
+      "en": "Slow, architectural pacing and minimal type let the materials speak for themselves.",
+      "ar": "إيقاع هادئ معماري ونصوص بسيطة تترك المواد تتحدث عن نفسها."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "After Effects"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eurotec-saviola"
+    },
+    "order": 14
+  },
+  {
+    "id": "eramex-vsl",
+    "title": {
+      "en": "40-Second Sales Video",
+      "ar": "فيديو مبيعات في ٤٠ ثانية"
+    },
+    "client": {
+      "en": "Eram Ex",
+      "ar": "إيرام إكس"
+    },
+    "role": {
+      "en": "Script edit, motion, UI animation",
+      "ar": "مونتاج السيناريو، موشن، تحريك واجهات"
+    },
+    "summary": {
+      "en": "The whole Eram Ex app, from order to delivery, in 40 seconds.",
+      "ar": "تطبيق إيرام إكس كاملًا، من الطلب للتسليم، في ٤٠ ثانية."
+    },
+    "description": {
+      "en": "A tight video sales letter: hook, problem, product demo and call to action, built to convert on social.",
+      "ar": "فيديو مبيعات مكثّف: جذب، مشكلة، عرض للمنتج ودعوة لاتخاذ إجراء، مصمم ليحقق نتائج على السوشيال."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "After Effects"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "eramex-vsl"
+    },
+    "order": 15
+  },
+  {
+    "id": "homeservice-peephole",
+    "title": {
+      "en": "Through the Peephole",
+      "ar": "من العين السحرية"
+    },
+    "client": {
+      "en": "Home Service",
+      "ar": "هوم سيرفس"
+    },
+    "role": {
+      "en": "Edit, effects",
+      "ar": "مونتاج، مؤثرات"
+    },
+    "summary": {
+      "en": "A fisheye POV ad seen through the front-door peephole.",
+      "ar": "إعلان بمنظور عين السمكة من خلال العين السحرية للباب."
+    },
+    "description": {
+      "en": "A simple, scroll-stopping idea: who's at the door? The answer is the Home Service team.",
+      "ar": "فكرة بسيطة توقف التمرير: مين على الباب؟ الإجابة: فريق هوم سيرفس."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "After Effects"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "homeservice-peephole"
+    },
+    "order": 16
+  },
+  {
+    "id": "homeservice-halloween",
+    "title": {
+      "en": "Halloween Clean-Up",
+      "ar": "تنظيف الهالوين"
+    },
+    "client": {
+      "en": "Home Service",
+      "ar": "هوم سيرفس"
+    },
+    "role": {
+      "en": "Edit, color, sound design",
+      "ar": "مونتاج، تلوين، تصميم صوت"
+    },
+    "summary": {
+      "en": "A moody, horror-style seasonal spot with a cleaning twist.",
+      "ar": "إعلان موسمي بطابع رعب مع لمسة تنظيف."
+    },
+    "description": {
+      "en": "Low-key lighting, a cold grade and horror sound design, flipped into a cleaning ad.",
+      "ar": "إضاءة خافتة وتلوين بارد وتصميم صوت مرعب، يتحوّل في النهاية إلى إعلان تنظيف."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "homeservice-halloween"
+    },
+    "order": 17
+  },
+  {
+    "id": "erammedia-egypt-branding",
+    "title": {
+      "en": "Eram Media Egypt",
+      "ar": "إيرام ميديا مصر"
+    },
+    "client": {
+      "en": "Eram Media",
+      "ar": "إيرام ميديا"
+    },
+    "role": {
+      "en": "Brand motion",
+      "ar": "حركة الهوية"
+    },
+    "summary": {
+      "en": "A motion identity for the Egypt launch, built from the logo's pill shapes.",
+      "ar": "هوية متحركة لإطلاق مصر، مبنية من أشكال الشعار."
+    },
+    "description": {
+      "en": "The logo breaks into a rhythmic pattern of pills and reassembles, giving the Egypt launch a recognisable motion signature.",
+      "ar": "الشعار يتفكك إلى نمط إيقاعي ثم يعود ليتجمّع، ليمنح إطلاق مصر بصمة حركة مميزة."
+    },
+    "category": "branding",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "erammedia-egypt-branding"
+    },
+    "order": 18
+  },
+  {
+    "id": "tbm-logo",
+    "title": {
+      "en": "TBM Logo Reveal",
+      "ar": "ظهور شعار تي بي إم"
+    },
+    "client": {
+      "en": "TBM",
+      "ar": "تي بي إم"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "A textured, punchy logo reveal.",
+      "ar": "ظهور شعار بملمس وإيقاع قوي."
+    },
+    "description": {
+      "en": "A short logo sting with grain and texture, made to open and close every TBM video.",
+      "ar": "تحريك شعار قصير بملمس وحبيبات، يُستخدم لافتتاح وختام كل فيديو لتي بي إم."
+    },
+    "category": "branding",
+    "year": 2026,
+    "tools": [
+      "After Effects"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "tbm-logo"
+    },
+    "order": 19
+  },
+  {
+    "id": "dars-online-logo",
+    "title": {
+      "en": "Dars Online Logo",
+      "ar": "شعار درس أونلاين"
+    },
+    "client": {
+      "en": "Dars Online",
+      "ar": "درس أونلاين"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "The book opens, the signal connects: an e-learning logo in motion.",
+      "ar": "الكتاب يُفتح والإشارة تتصل: شعار منصة تعليمية يتحرك."
+    },
+    "description": {
+      "en": "A logo animation that tells the brand idea in five seconds: learning, delivered online.",
+      "ar": "تحريك شعار يحكي فكرة العلامة في خمس ثوانٍ: التعلّم، عبر الإنترنت."
+    },
+    "category": "branding",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "dars-online-logo"
+    },
+    "order": 20
+  },
+  {
+    "id": "basic-cup-logo",
+    "title": {
+      "en": "Basic Cup Logo",
+      "ar": "شعار بيسك كب"
+    },
+    "client": {
+      "en": "Basic Cup",
+      "ar": "بيسك كب"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "A minimal logo animation for a specialty coffee brand.",
+      "ar": "تحريك شعار بسيط لعلامة قهوة مختصة."
+    },
+    "description": {
+      "en": "Clean geometry and a confident ease, matching the brand's minimal identity.",
+      "ar": "هندسة نظيفة وحركة واثقة تناسب هوية العلامة البسيطة."
+    },
+    "category": "branding",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "basic-cup-logo"
+    },
+    "order": 21
+  },
+  {
+    "id": "steed-reel",
+    "title": {
+      "en": "Steed Engine Oil",
+      "ar": "زيت محركات ستيد"
+    },
+    "client": {
+      "en": "Steed",
+      "ar": "ستيد"
+    },
+    "role": {
+      "en": "Motion design, edit",
+      "ar": "موشن جرافيك، مونتاج"
+    },
+    "summary": {
+      "en": "A high-energy product reel: superior protection, unmatched performance.",
+      "ar": "ريل منتج مليء بالطاقة: حماية فائقة وأداء لا يُضاهى."
+    },
+    "description": {
+      "en": "Fast product shots, liquid motion and bold Arabic type for an engine-oil launch.",
+      "ar": "لقطات منتج سريعة وحركة سوائل ونصوص عربية جريئة لإطلاق زيت محركات."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Premiere Pro"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "steed-reel"
+    },
+    "order": 22
+  },
+  {
+    "id": "playit-ramadan",
+    "title": {
+      "en": "Play It: Ramadan Vouchers",
+      "ar": "بلاي إت: قسائم رمضان"
+    },
+    "client": {
+      "en": "Play It",
+      "ar": "بلاي إت"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "A festive motion piece promoting Ramadan vouchers for a mobile gaming app.",
+      "ar": "عمل موشن احتفالي يروّج لقسائم رمضان في تطبيق ألعاب."
+    },
+    "description": {
+      "en": "Playful visuals and seasonal Ramadan details come together to push the app's voucher campaign on social.",
+      "ar": "عناصر مرحة وتفاصيل رمضانية تجتمع لدعم حملة القسائم على السوشيال."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1113512058"
+    },
+    "order": 2.5
+  },
+  {
+    "id": "eram-drive-character",
+    "title": {
+      "en": "Eram Drive: Character Commercial",
+      "ar": "إيرام درايف: إعلان بالشخصيات"
+    },
+    "client": {
+      "en": "Eram Drive · via Eram Media",
+      "ar": "إيرام درايف · مع إيرام ميديا"
+    },
+    "role": {
+      "en": "Illustration, character animation",
+      "ar": "رسم، تحريك شخصيات"
+    },
+    "summary": {
+      "en": "A character-driven animated commercial for the Eram Drive campaign.",
+      "ar": "إعلان متحرك قائم على الشخصيات لحملة إيرام درايف."
+    },
+    "description": {
+      "en": "Expressive characters carry the story, turning the campaign message into a short animated film.",
+      "ar": "شخصيات معبّرة تحمل القصة، وتحوّل رسالة الحملة إلى فيلم متحرك قصير."
+    },
+    "category": "animation",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1120634845"
+    },
+    "order": 4.5
+  },
+  {
+    "id": "burghr-flat-ad",
+    "title": {
+      "en": "Burghr: New Branch",
+      "ar": "برجر: الفرع الجديد"
+    },
+    "client": {
+      "en": "Burghr",
+      "ar": "برجر"
+    },
+    "role": {
+      "en": "Illustration, character animation",
+      "ar": "رسم، تحريك شخصيات"
+    },
+    "summary": {
+      "en": "A flat-style motion ad announcing a new burger branch.",
+      "ar": "إعلان موشن بأسلوب فلات للإعلان عن فرع برجر جديد."
+    },
+    "description": {
+      "en": "Flat illustration and snappy timing keep the brand playful while making the new location the hero.",
+      "ar": "رسوم فلات وتوقيت سريع يحافظان على روح العلامة المرحة مع إبراز الفرع الجديد."
+    },
+    "category": "animation",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1088754473"
+    },
+    "order": 6.5
+  },
+  {
+    "id": "eramgroup-motion-ad",
+    "title": {
+      "en": "Eram Group Motion Ad",
+      "ar": "إعلان موشن لمجموعة إيرام"
+    },
+    "client": {
+      "en": "Eram Group · via Eram Media",
+      "ar": "مجموعة إيرام · مع إيرام ميديا"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "A landscape motion ad for Eram Group, produced with Eram Media.",
+      "ar": "إعلان موشن أفقي لمجموعة إيرام، بالتعاون مع إيرام ميديا."
+    },
+    "description": {
+      "en": "A landscape motion ad for Eram Group, produced with Eram Media.",
+      "ar": "إعلان موشن أفقي لمجموعة إيرام، بالتعاون مع إيرام ميديا."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1219723923"
+    },
+    "order": 8.5
+  },
+  {
+    "id": "sukoon-app-promo",
+    "title": {
+      "en": "Sukoon App Promo",
+      "ar": "فيديو ترويجي لتطبيق سكون"
+    },
+    "client": {
+      "en": "Sukoon",
+      "ar": "سكون"
+    },
+    "role": {
+      "en": "Motion design, UI animation",
+      "ar": "موشن جرافيك، تحريك واجهات"
+    },
+    "summary": {
+      "en": "A promotional video introducing the Sukoon app.",
+      "ar": "فيديو ترويجي يعرّف بتطبيق سكون."
+    },
+    "description": {
+      "en": "A promotional video introducing the Sukoon app.",
+      "ar": "فيديو ترويجي يعرّف بتطبيق سكون."
+    },
+    "category": "motion-graphics",
+    "year": 2026,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1219725608"
+    },
+    "order": 10.5
+  },
+  {
+    "id": "maghrabi-podcast",
+    "title": {
+      "en": "Maghrabi Perfumes Podcast",
+      "ar": "بودكاست مغربي للعطور"
+    },
+    "client": {
+      "en": "Maghrabi Perfumes",
+      "ar": "مغربي للعطور"
+    },
+    "role": {
+      "en": "Podcast edit, graphics",
+      "ar": "مونتاج بودكاست، جرافيك"
+    },
+    "summary": {
+      "en": "A podcast episode with a fragrance reviewer, cut for social.",
+      "ar": "حلقة بودكاست مع مراجع عطور، ممنتجة للسوشيال."
+    },
+    "description": {
+      "en": "A podcast episode with a fragrance reviewer, cut for social.",
+      "ar": "حلقة بودكاست مع مراجع عطور، ممنتجة للسوشيال."
+    },
+    "category": "video-editing",
+    "year": 2026,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1219726147"
+    },
+    "order": 12.5
+  },
+  {
+    "id": "eram-drive-promo",
+    "title": {
+      "en": "Eram Drive: Animated Promo",
+      "ar": "إيرام درايف: فيديو ترويجي متحرك"
+    },
+    "client": {
+      "en": "Eram Drive · via Eram Media",
+      "ar": "إيرام درايف · مع إيرام ميديا"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "Sleek visuals and smooth transitions for the Eram Drive campaign.",
+      "ar": "عناصر أنيقة وانتقالات سلسة لحملة إيرام درايف."
+    },
+    "description": {
+      "en": "Sleek visuals and smooth transitions for the Eram Drive campaign.",
+      "ar": "عناصر أنيقة وانتقالات سلسة لحملة إيرام درايف."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1114561187"
+    },
+    "order": 14.5
+  },
+  {
+    "id": "break-the-mold",
+    "title": {
+      "en": "Break the Mold",
+      "ar": "اكسر القالب"
+    },
+    "client": {
+      "en": "Freelance client",
+      "ar": "عميل مستقل"
+    },
+    "role": {
+      "en": "Edit, voice-over",
+      "ar": "مونتاج، تعليق صوتي"
+    },
+    "summary": {
+      "en": "A landscape edit with voice-over, made with content creator Nour Tareq.",
+      "ar": "مونتاج أفقي مع تعليق صوتي، بالتعاون مع صانعة المحتوى نور طارق."
+    },
+    "description": {
+      "en": "A landscape edit with voice-over, made with content creator Nour Tareq.",
+      "ar": "مونتاج أفقي مع تعليق صوتي، بالتعاون مع صانعة المحتوى نور طارق."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "vimeo",
+      "id": "1097814909"
+    },
+    "order": 16.5
+  },
+  {
+    "id": "burghr-grand-opening",
+    "title": {
+      "en": "Burghr: Grand Opening",
+      "ar": "برجر: الافتتاح الكبير"
+    },
+    "client": {
+      "en": "Burghr",
+      "ar": "برجر"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "Bold type and brand pattern for a grand-opening announcement.",
+      "ar": "نصوص جريئة ونمط العلامة للإعلان عن الافتتاح الكبير."
+    },
+    "description": {
+      "en": "Bold type and brand pattern for a grand-opening announcement.",
+      "ar": "نصوص جريئة ونمط العلامة للإعلان عن الافتتاح الكبير."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "burghr-grand-opening"
+    },
+    "order": 17.5
+  },
+  {
+    "id": "el-santo-tacos-motion",
+    "title": {
+      "en": "El Santo Tacos",
+      "ar": "إل سانتو تاكوز"
+    },
+    "client": {
+      "en": "El Santo Tacos",
+      "ar": "إل سانتو تاكوز"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "A punchy food-motion reel for a taco brand.",
+      "ar": "ريل موشن طعام سريع لعلامة تاكو."
+    },
+    "description": {
+      "en": "A punchy food-motion reel for a taco brand.",
+      "ar": "ريل موشن طعام سريع لعلامة تاكو."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "el-santo-tacos-motion"
+    },
+    "order": 18.5
+  },
+  {
+    "id": "summer-is-here",
+    "title": {
+      "en": "Summer Is Here",
+      "ar": "الصيف وصل"
+    },
+    "client": {
+      "en": "Slip & Go",
+      "ar": "سليب آند جو"
+    },
+    "role": {
+      "en": "Illustration, character animation",
+      "ar": "رسم، تحريك شخصيات"
+    },
+    "summary": {
+      "en": "A sunny illustrated beach animation for the summer flip-flop collection.",
+      "ar": "تحريك شاطئ مرسوم ومشمس لمجموعة الشباشب الصيفية."
+    },
+    "description": {
+      "en": "A sunny illustrated beach animation for the summer flip-flop collection.",
+      "ar": "تحريك شاطئ مرسوم ومشمس لمجموعة الشباشب الصيفية."
+    },
+    "category": "animation",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "summer-is-here"
+    },
+    "order": 19.5
+  },
+  {
+    "id": "new-material",
+    "title": {
+      "en": "New Material",
+      "ar": "خامة جديدة"
+    },
+    "client": {
+      "en": "Slip & Go",
+      "ar": "سليب آند جو"
+    },
+    "role": {
+      "en": "Motion design, animation",
+      "ar": "موشن جرافيك، تحريك"
+    },
+    "summary": {
+      "en": "Bold color and bouncy product motion introducing new flip-flop materials.",
+      "ar": "ألوان جريئة وحركة منتج مرنة تقدّم خامات الشباشب الجديدة."
+    },
+    "description": {
+      "en": "Bold color and bouncy product motion introducing new flip-flop materials.",
+      "ar": "ألوان جريئة وحركة منتج مرنة تقدّم خامات الشباشب الجديدة."
+    },
+    "category": "motion-graphics",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "new-material"
+    },
+    "order": 20.5
+  },
+  {
+    "id": "mascot-animation",
+    "title": {
+      "en": "Club 01 Mascot",
+      "ar": "شخصية كلوب ٠١"
+    },
+    "client": {
+      "en": "Club 01",
+      "ar": "كلوب ٠١"
+    },
+    "role": {
+      "en": "Illustration, character animation",
+      "ar": "رسم، تحريك شخصيات"
+    },
+    "summary": {
+      "en": "A glowing character mascot animated for Club 01's Instagram.",
+      "ar": "شخصية مضيئة متحركة لإنستغرام كلوب ٠١."
+    },
+    "description": {
+      "en": "A glowing character mascot animated for Club 01's Instagram.",
+      "ar": "شخصية مضيئة متحركة لإنستغرام كلوب ٠١."
+    },
+    "category": "animation",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator",
+      "Photoshop"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "mascot-animation"
+    },
+    "order": 21.5
+  },
+  {
+    "id": "designer-home",
+    "title": {
+      "en": "Designer Home: SEO Explainer",
+      "ar": "ديزاينر هوم: شرح الـ SEO"
+    },
+    "client": {
+      "en": "Designer Home",
+      "ar": "ديزاينر هوم"
+    },
+    "role": {
+      "en": "UI & web animation",
+      "ar": "تحريك واجهات ومواقع"
+    },
+    "summary": {
+      "en": "An Arabic motion explainer on how SEO brings more visitors to a website.",
+      "ar": "فيديو موشن بالعربية يشرح كيف يزيد الـ SEO زوار الموقع."
+    },
+    "description": {
+      "en": "An Arabic motion explainer on how SEO brings more visitors to a website.",
+      "ar": "فيديو موشن بالعربية يشرح كيف يزيد الـ SEO زوار الموقع."
+    },
+    "category": "motion-graphics",
+    "year": 2024,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "designer-home"
+    },
+    "order": 22.5
+  },
+  {
+    "id": "arcan-calendar",
+    "title": {
+      "en": "Arcan: Calendar",
+      "ar": "أركان: التقويم"
+    },
+    "client": {
+      "en": "Arcan Interior",
+      "ar": "أركان إنتيريور"
+    },
+    "role": {
+      "en": "UI & web animation",
+      "ar": "تحريك واجهات ومواقع"
+    },
+    "summary": {
+      "en": "A landscape illustration animation for Arcan Interior.",
+      "ar": "تحريك رسوم أفقي لأركان إنتيريور."
+    },
+    "description": {
+      "en": "A landscape illustration animation for Arcan Interior.",
+      "ar": "تحريك رسوم أفقي لأركان إنتيريور."
+    },
+    "category": "animation",
+    "year": 2024,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "arcan-calendar"
+    },
+    "order": 23.5
+  },
+  {
+    "id": "arcan-attraction",
+    "title": {
+      "en": "Arcan Website: Attraction",
+      "ar": "موقع أركان: الجذب"
+    },
+    "client": {
+      "en": "Arcan Interior",
+      "ar": "أركان إنتيريور"
+    },
+    "role": {
+      "en": "UI & web animation",
+      "ar": "تحريك واجهات ومواقع"
+    },
+    "summary": {
+      "en": "An isometric web animation made for the Arcan Interior website.",
+      "ar": "تحريك أيزومتري لموقع أركان إنتيريور."
+    },
+    "description": {
+      "en": "An isometric web animation made for the Arcan Interior website.",
+      "ar": "تحريك أيزومتري لموقع أركان إنتيريور."
+    },
+    "category": "animation",
+    "year": 2024,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "arcan-attraction"
+    },
+    "order": 24.5
+  },
+  {
+    "id": "arcan-cloud-rendering",
+    "title": {
+      "en": "Arcan Website: Cloud Rendering",
+      "ar": "موقع أركان: الرندر السحابي"
+    },
+    "client": {
+      "en": "Arcan Interior",
+      "ar": "أركان إنتيريور"
+    },
+    "role": {
+      "en": "UI & web animation",
+      "ar": "تحريك واجهات ومواقع"
+    },
+    "summary": {
+      "en": "An isometric loop explaining cloud rendering on the Arcan website.",
+      "ar": "حلقة أيزومترية تشرح الرندر السحابي على موقع أركان."
+    },
+    "description": {
+      "en": "An isometric loop explaining cloud rendering on the Arcan website.",
+      "ar": "حلقة أيزومترية تشرح الرندر السحابي على موقع أركان."
+    },
+    "category": "animation",
+    "year": 2024,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "arcan-cloud-rendering"
+    },
+    "order": 25.5
+  },
+  {
+    "id": "elevate-aerial",
+    "title": {
+      "en": "Elevate: The Finishes",
+      "ar": "إليفيت: التشطيبات"
+    },
+    "client": {
+      "en": "Elevate Construction",
+      "ar": "إليفيت للإنشاءات"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "A social edit showing off high-end interior finishes.",
+      "ar": "مونتاج سوشيال يستعرض تشطيبات داخلية فاخرة."
+    },
+    "description": {
+      "en": "A social edit showing off high-end interior finishes.",
+      "ar": "مونتاج سوشيال يستعرض تشطيبات داخلية فاخرة."
+    },
+    "category": "video-editing",
+    "year": 2024,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "elevate-aerial"
+    },
+    "order": 26.5
+  },
+  {
+    "id": "elevate-site",
+    "title": {
+      "en": "Elevate: On Site",
+      "ar": "إليفيت: في الموقع"
+    },
+    "client": {
+      "en": "Elevate Construction",
+      "ar": "إليفيت للإنشاءات"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "A campaign edit built on outdoor project footage.",
+      "ar": "مونتاج حملة مبني على لقطات خارجية للمشروع."
+    },
+    "description": {
+      "en": "A campaign edit built on outdoor project footage.",
+      "ar": "مونتاج حملة مبني على لقطات خارجية للمشروع."
+    },
+    "category": "video-editing",
+    "year": 2024,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "elevate-site"
+    },
+    "order": 27.5
+  },
+  {
+    "id": "burghr-cola",
+    "title": {
+      "en": "Burghr: Cola",
+      "ar": "برجر: كولا"
+    },
+    "client": {
+      "en": "Burghr",
+      "ar": "برجر"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "A fast product edit pairing burgers with Super Soda cola.",
+      "ar": "مونتاج منتج سريع يجمع البرجر مع كولا سوبر صودا."
+    },
+    "description": {
+      "en": "A fast product edit pairing burgers with Super Soda cola.",
+      "ar": "مونتاج منتج سريع يجمع البرجر مع كولا سوبر صودا."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "burghr-cola"
+    },
+    "order": 28.5
+  },
+  {
+    "id": "burghr-food",
+    "title": {
+      "en": "Burghr: Burger & Fries",
+      "ar": "برجر: برجر وبطاطس"
+    },
+    "client": {
+      "en": "Burghr",
+      "ar": "برجر"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "Close-up food footage cut to the beat.",
+      "ar": "لقطات طعام قريبة على إيقاع الموسيقى."
+    },
+    "description": {
+      "en": "Close-up food footage cut to the beat.",
+      "ar": "لقطات طعام قريبة على إيقاع الموسيقى."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "burghr-food"
+    },
+    "order": 29.5
+  },
+  {
+    "id": "burghr-website",
+    "title": {
+      "en": "Burghr: One Click Away",
+      "ar": "برجر: على بُعد ضغطة"
+    },
+    "client": {
+      "en": "Burghr",
+      "ar": "برجر"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "Kinetic type and food shots pushing online ordering: you're one click away from flavor.",
+      "ar": "نصوص متحركة ولقطات طعام تدعم الطلب أونلاين: أنت على بُعد ضغطة من الطعم."
+    },
+    "description": {
+      "en": "Kinetic type and food shots pushing online ordering: you're one click away from flavor.",
+      "ar": "نصوص متحركة ولقطات طعام تدعم الطلب أونلاين: أنت على بُعد ضغطة من الطعم."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "burghr-website"
+    },
+    "order": 30.5
+  },
+  {
+    "id": "nafisa",
+    "title": {
+      "en": "Nafisa",
+      "ar": "نفيسة"
+    },
+    "client": {
+      "en": "Freelance client",
+      "ar": "عميل مستقل"
+    },
+    "role": {
+      "en": "Edit, motion graphics",
+      "ar": "مونتاج، موشن جرافيك"
+    },
+    "summary": {
+      "en": "A social edit mixing map graphics with bold Arabic type.",
+      "ar": "مونتاج سوشيال يمزج رسوم الخرائط مع نصوص عربية جريئة."
+    },
+    "description": {
+      "en": "A social edit mixing map graphics with bold Arabic type.",
+      "ar": "مونتاج سوشيال يمزج رسوم الخرائط مع نصوص عربية جريئة."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "nafisa"
+    },
+    "order": 32.5
+  },
+  {
+    "id": "club-01",
+    "title": {
+      "en": "Club 01",
+      "ar": "كلوب ٠١"
+    },
+    "client": {
+      "en": "Club 01",
+      "ar": "كلوب ٠١"
+    },
+    "role": {
+      "en": "Edit, sound, color",
+      "ar": "مونتاج، صوت، تلوين"
+    },
+    "summary": {
+      "en": "A lifestyle edit with floating photo frames and live footage.",
+      "ar": "مونتاج لايف ستايل بإطارات صور عائمة ولقطات حقيقية."
+    },
+    "description": {
+      "en": "A lifestyle edit with floating photo frames and live footage.",
+      "ar": "مونتاج لايف ستايل بإطارات صور عائمة ولقطات حقيقية."
+    },
+    "category": "video-editing",
+    "year": 2025,
+    "tools": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "club-01"
+    },
+    "order": 33.5
+  },
+  {
+    "id": "marmar-logo",
+    "title": {
+      "en": "MarMar Ice Cream Logo",
+      "ar": "شعار مرمر آيس كريم"
+    },
+    "client": {
+      "en": "MarMar Ice Cream",
+      "ar": "مرمر آيس كريم"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "A playful logo animation for an ice-cream brand.",
+      "ar": "تحريك شعار مرح لعلامة آيس كريم."
+    },
+    "description": {
+      "en": "A playful logo animation for an ice-cream brand.",
+      "ar": "تحريك شعار مرح لعلامة آيس كريم."
+    },
+    "category": "branding",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "marmar-logo"
+    },
+    "order": 34.5
+  },
+  {
+    "id": "mega-home-logo",
+    "title": {
+      "en": "Mega Home Logo",
+      "ar": "شعار ميجا هوم"
+    },
+    "client": {
+      "en": "Mega Home Real Estate",
+      "ar": "ميجا هوم العقارية"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "A clean logo reveal for a real-estate brand.",
+      "ar": "ظهور شعار نظيف لعلامة عقارية."
+    },
+    "description": {
+      "en": "A clean logo reveal for a real-estate brand.",
+      "ar": "ظهور شعار نظيف لعلامة عقارية."
+    },
+    "category": "branding",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "mega-home-logo"
+    },
+    "order": 35.5
+  },
+  {
+    "id": "tacos-boy-logo",
+    "title": {
+      "en": "Tacos Boy Logo",
+      "ar": "شعار تاكوز بوي"
+    },
+    "client": {
+      "en": "Tacos Boy",
+      "ar": "تاكوز بوي"
+    },
+    "role": {
+      "en": "Logo animation",
+      "ar": "تحريك الشعار"
+    },
+    "summary": {
+      "en": "A playful logo animation for a taco brand.",
+      "ar": "تحريك شعار مرح لعلامة تاكو."
+    },
+    "description": {
+      "en": "A playful logo animation for a taco brand.",
+      "ar": "تحريك شعار مرح لعلامة تاكو."
+    },
+    "category": "branding",
+    "year": 2025,
+    "tools": [
+      "After Effects",
+      "Illustrator"
+    ],
+    "video": {
+      "provider": "file",
+      "id": "tacos-boy-logo"
+    },
+    "order": 36.5
+  }
+]

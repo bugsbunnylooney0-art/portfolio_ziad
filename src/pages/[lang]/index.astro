@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import WorkGrid from '../../components/WorkGrid.astro';
+import Designs from '../../components/Designs.astro';
+import Services from '../../components/Services.astro';
+import Clients from '../../components/Clients.astro';
+import About from '../../components/About.astro';
+import Experience from '../../components/Experience.astro';
+import Contact from '../../components/Contact.astro';
+import { LANGS, type Lang } from '../../i18n/ui';
+import { site } from '../../config/site';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const c = site.contact;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: site.name[lang],
+  jobTitle: site.title[lang],
+  url: new URL(`/${lang}/`, Astro.site).href,
+  email: `mailto:${c.email}`,
+  address: { '@type': 'PostalAddress', addressLocality: site.location[lang] },
+  telephone: `+${c.whatsapp}`,
+  worksFor: { '@type': 'Organization', name: 'Eram Group' },
+  sameAs: [`https://vimeo.com/${c.vimeo}`, `https://www.behance.net/${c.behance}`],
+  knowsAbout: ['Motion Graphics', 'Animation', 'Video Editing', 'Brand Motion', 'Social Media Design'],
+};
+---
+
+<BaseLayout lang={lang} jsonLd={jsonLd}>
+  <Hero lang={lang} />
+  <WorkGrid lang={lang} />
+  <Clients lang={lang} />
+  <Designs lang={lang} />
+  <Services lang={lang} />
+  <About lang={lang} />
+  <Experience lang={lang} />
+  <Contact lang={lang} />
+</BaseLayout>

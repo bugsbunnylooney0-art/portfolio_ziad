@@ -1,0 +1,38 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import { site } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+// Duplicate the list so the marquee loops seamlessly.
+const loop = [...site.clients, ...site.clients];
+---
+
+<section class="border-line border-y py-14 sm:py-20" aria-labelledby="clients-title">
+  <p id="clients-title" class="eyebrow container-x mb-10 text-center" data-reveal>{t('clients.eyebrow')}</p>
+  <div class="marquee overflow-hidden" dir="ltr">
+    <ul class="marquee-track flex w-max items-center gap-16 sm:gap-24">
+      {
+        loop.map((c, i) => (
+          <li aria-hidden={i >= site.clients.length ? 'true' : undefined} class="shrink-0">
+            {c.logo ? (
+              <img
+                src={c.logo}
+                alt={c.name}
+                loading="lazy"
+                class="h-8 w-auto opacity-50 brightness-0 invert transition-opacity hover:opacity-100 sm:h-10"
+              />
+            ) : (
+              <span class="text-paper/40 hover:text-paper font-display text-3xl tracking-wide whitespace-nowrap uppercase transition-colors sm:text-4xl">
+                {c.name}
+              </span>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

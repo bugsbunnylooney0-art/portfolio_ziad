@@ -1,0 +1,123 @@
+---
+import { otherLang, switchLangPath, useT, type Lang } from '../i18n/ui';
+import { site } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const home = `/${lang}/`;
+const links = [
+  { href: `${home}#work`, label: t('nav.work') },
+  { href: `${home}#designs`, label: t('nav.designs') },
+  { href: `${home}#services`, label: t('nav.services') },
+  { href: `${home}#about`, label: t('nav.about') },
+  { href: `${home}#contact`, label: t('nav.contact') },
+];
+const to = otherLang(lang);
+const switchHref = switchLangPath(Astro.url.pathname, to);
+---
+
+<header
+  data-header
+  class="fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,transform] duration-500"
+>
+  <div class="container-x flex h-16 items-center justify-between gap-4 sm:h-20">
+    <a href={home} class="display text-xl tracking-wide sm:text-2xl" aria-label={site.name[lang]}>
+      {site.name[lang]}<span class="text-accent">.</span>
+    </a>
+
+    <nav aria-label="Main" class="hidden md:block">
+      <ul class="flex items-center gap-8 text-sm">
+        {
+          links.map((l) => (
+            <li>
+              <a href={l.href} class="link-underline py-1 text-paper/80 hover:text-paper">
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a
+        href={switchHref}
+        hreflang={to}
+        lang={to}
+        aria-label={t('nav.switchLabel')}
+        class="border-line hover:border-accent hover:text-accent rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors"
+      >
+        {t('nav.switch')}
+      </a>
+      <button
+        type="button"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="border-line grid size-10 place-items-center rounded-full border md:hidden"
+      >
+        <span class="sr-only">{t('nav.menu')}</span>
+        <span class="relative block h-3 w-5" aria-hidden="true">
+          <span class="bg-paper absolute inset-x-0 top-0 h-0.5 transition-transform" data-bar1
+          ></span>
+          <span class="bg-paper absolute inset-x-0 bottom-0 h-0.5 transition-transform" data-bar2
+          ></span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <nav
+    id="mobile-menu"
+    aria-label="Mobile"
+    hidden
+    class="bg-ink/95 fixed inset-0 top-16 z-40 backdrop-blur-xl md:hidden"
+  >
+    <ul class="container-x flex flex-col gap-2 pt-10">
+      {
+        links.map((l) => (
+          <li>
+            <a href={l.href} data-menu-link class="display block py-2 text-5xl">
+              {l.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const header = document.querySelector<HTMLElement>('[data-header]')!;
+  const toggle = document.querySelector<HTMLButtonElement>('[data-menu-toggle]')!;
+  const menu = document.getElementById('mobile-menu')!;
+  const bar1 = toggle.querySelector<HTMLElement>('[data-bar1]')!;
+  const bar2 = toggle.querySelector<HTMLElement>('[data-bar2]')!;
+
+  const setOpen = (open: boolean) => {
+    toggle.setAttribute('aria-expanded', String(open));
+    menu.hidden = !open;
+    document.documentElement.classList.toggle('lenis-stopped', open);
+    bar1.style.transform = open ? 'translateY(5px) rotate(45deg)' : '';
+    bar2.style.transform = open ? 'translateY(-5px) rotate(-45deg)' : '';
+  };
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu.querySelectorAll('[data-menu-link]').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => e.key === 'Escape' && setOpen(false));
+
+  // Solid background once scrolled; hide on scroll down, show on scroll up.
+  let last = 0;
+  const onScroll = () => {
+    const y = window.scrollY;
+    header.classList.toggle('bg-ink/80', y > 40);
+    header.classList.toggle('backdrop-blur-md', y > 40);
+    const hide = y > last && y > 400 && toggle.getAttribute('aria-expanded') !== 'true';
+    header.style.transform = hide ? 'translateY(-100%)' : '';
+    last = y;
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>

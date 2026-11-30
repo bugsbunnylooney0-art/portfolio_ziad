@@ -1,0 +1,20 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import { site } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const year = new Date().getFullYear();
+---
+
+<footer class="border-line border-t">
+  <div
+    class="container-x text-mute flex flex-col items-start justify-between gap-4 py-8 text-sm sm:flex-row sm:items-center"
+  >
+    <p>© {year} {site.name[lang]}. {t('footer.rights')}</p>
+    <a href="#main" class="link-underline hover:text-paper">{t('footer.top')} ↑</a>
+  </div>
+</footer>

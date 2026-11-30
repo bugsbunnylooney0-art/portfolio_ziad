@@ -1,0 +1,296 @@
+{
+  "$comment": "Source files for the portfolio media. Paths are relative to MEDIA_SOURCE_ROOT (default E:/Ziad Work). Run `npm run media` to (re)build web versions into public/media/. `start` = where the hover preview begins (seconds), `poster` = poster frame time (seconds, or \"end\"), `bg` = color to flatten transparent videos onto.",
+  "videos": [
+    {
+      "id": "eramex-gta-mission",
+      "src": "eram ex/47.eram ex vid 31 (gta mission loading)/exp/v11/eramex vid 31 gta mission v11.mp4"
+    },
+    {
+      "id": "erammedia-cube-journey",
+      "src": "eram media/23.eram media cube journey/exp/eram media cube journey 9x16 v5.mp4"
+    },
+    {
+      "id": "eramex-cross-section",
+      "src": "eram ex/51.eram ex vid 35 (cross-section)/exp/v4_audio/eramex vid 35 cross-section v4 real (audio).mp4"
+    },
+    {
+      "id": "eramgroup-new-year-2027",
+      "src": "eram group/18.eram group new year 2027 vid/exp/export/eram group new year 2027 vid v4.mp4"
+    },
+    {
+      "id": "eramex-eid",
+      "src": "eram ex/5.eram ex animation eid vid 03/exp/eram ex eid.mp4"
+    },
+    {
+      "id": "homeservice-gta-mission",
+      "src": "home service/28.home service vid 22 (gta mission)/exp/v11/home service vid 22 gta mission v11.mp4"
+    },
+    {
+      "id": "eramex-game",
+      "src": "eram ex/26.eram ex vid 15 game vid/exp/export/eramex vid 15 game v4.mp4"
+    },
+    {
+      "id": "tbm-shapes-motion",
+      "src": "tbm/03.tbm shapes motion/exp/tbm shapes motion v6.mp4"
+    },
+    {
+      "id": "eramex-national-day",
+      "src": "eram ex/2.eram ex national day/national day.mp4"
+    },
+    {
+      "id": "eramex-window-to-window",
+      "src": "eram ex/50.eram ex vid 34 (window to window)/exp/v2/eramex vid 34 window to window v2.mp4"
+    },
+    {
+      "id": "erammedia-grunge-intro",
+      "src": "eram media/31.eram media grunge intro/exp/v7/eram media grunge intro 9x16 v7.mp4"
+    },
+    {
+      "id": "eramgroup-brands",
+      "src": "eram group/14.eram group brands vid/exp/eram group brands 01.mp4"
+    },
+    {
+      "id": "eramex-cities-routes",
+      "src": "eram ex/30.eram ex vid 19 (cities routes)/exp/v5/eramex vid 19 cities v5.mp4"
+    },
+    {
+      "id": "eurotec-saviola",
+      "src": "eurotec/3.eurotec saviola vid/exp/v7/eurotec saviola vid v7.mp4"
+    },
+    {
+      "id": "eramex-vsl",
+      "src": "eram ex/52.eram ex vid 36 (vsl)/exp/v8/eramex vid 36 vsl v8 40s.mp4"
+    },
+    {
+      "id": "homeservice-peephole",
+      "src": "home service/29.home service vid 23 (peephole doors)/exp/v03/home service vid 23 peephole doors v03.mp4"
+    },
+    {
+      "id": "homeservice-halloween",
+      "src": "home service/25.home service halloween vid/exp/home service halloween vid full.mp4"
+    },
+    {
+      "id": "erammedia-egypt-branding",
+      "src": "eram media/21.eram media egypt branding/exp/eram media egypt branding 9x16 v4.mp4"
+    },
+    {
+      "id": "tbm-logo",
+      "src": "tbm/logo animation/exp/TBM logo reveal 02.mp4",
+      "start": 0,
+      "poster": 2.5
+    },
+    {
+      "id": "dars-online-logo",
+      "src": "Dars Online/logo animation/exp/dars online logo animation alpha.mov",
+      "start": 0,
+      "poster": "end",
+      "bg": "white"
+    },
+    {
+      "id": "basic-cup-logo",
+      "src": "Basic Cup/branding/basic cup logo animation 2.mov",
+      "start": 0,
+      "poster": "end"
+    },
+    {
+      "id": "steed-reel",
+      "src": "old clients/steed/Reel 05 Steed (converted) folder/exp/New folder/steed cover website edited.mp4"
+    },
+    {
+      "id": "burghr-grand-opening",
+      "src": "D:/portfolio-downloads/drive/burghr-grand-opening.mp4"
+    },
+    {
+      "id": "el-santo-tacos-motion",
+      "src": "D:/portfolio-downloads/drive/el-santo-tacos-motion.mp4"
+    },
+    {
+      "id": "summer-is-here",
+      "src": "D:/portfolio-downloads/drive/summer-is-here.mp4"
+    },
+    {
+      "id": "new-material",
+      "src": "D:/portfolio-downloads/drive/new-material.mp4"
+    },
+    {
+      "id": "mascot-animation",
+      "src": "D:/portfolio-downloads/drive/mascot-animation.mp4"
+    },
+    {
+      "id": "designer-home",
+      "src": "D:/portfolio-downloads/drive/designer-home.mp4"
+    },
+    {
+      "id": "arcan-calendar",
+      "src": "D:/portfolio-downloads/drive/arcan-calendar.mp4"
+    },
+    {
+      "id": "arcan-attraction",
+      "src": "D:/portfolio-downloads/drive/arcan-attraction.gif"
+    },
+    {
+      "id": "arcan-cloud-rendering",
+      "src": "D:/portfolio-downloads/drive/arcan-cloud-rendering.gif"
+    },
+    {
+      "id": "elevate-aerial",
+      "src": "D:/portfolio-downloads/drive/elevate-aerial.mp4"
+    },
+    {
+      "id": "elevate-site",
+      "src": "D:/portfolio-downloads/drive/elevate-site.mp4"
+    },
+    {
+      "id": "burghr-cola",
+      "src": "D:/portfolio-downloads/drive/burghr-cola.mp4"
+    },
+    {
+      "id": "burghr-food",
+      "src": "D:/portfolio-downloads/drive/burghr-food.mp4"
+    },
+    {
+      "id": "burghr-website",
+      "src": "D:/portfolio-downloads/drive/burghr-website.mp4"
+    },
+    {
+      "id": "nafisa",
+      "src": "D:/portfolio-downloads/drive/nafisa.mp4"
+    },
+    {
+      "id": "club-01",
+      "src": "D:/portfolio-downloads/drive/club-01.mp4"
+    },
+    {
+      "id": "marmar-logo",
+      "src": "D:/portfolio-downloads/drive/marmar-logo.gif",
+      "start": 0,
+      "poster": "end"
+    },
+    {
+      "id": "mega-home-logo",
+      "src": "D:/portfolio-downloads/drive/mega-home-logo.gif",
+      "start": 0,
+      "poster": "end"
+    },
+    {
+      "id": "tacos-boy-logo",
+      "src": "D:/portfolio-downloads/drive/tacos-boy-logo.gif",
+      "start": 0,
+      "poster": "end"
+    }
+  ],
+  "designs": [
+    {
+      "id": "eramex-post-furniture",
+      "src": "eram ex/36.eram ex posts (recreated)/exp/final/eramex post 01_furniture (editable)v2.png"
+    },
+    {
+      "id": "eramex-post-tow",
+      "src": "eram ex/36.eram ex posts (recreated)/exp/final/eramex post 03_tow (editable).png"
+    },
+    {
+      "id": "eramex-post-reefer",
+      "src": "eram ex/36.eram ex posts (recreated)/exp/final/eramex post 02_reefer (editable).png"
+    },
+    {
+      "id": "eramex-wedding-01",
+      "src": "eram ex/25.eram ex wedding planner carousel/exp/export/eramex wedding carousel 01 v3.png"
+    },
+    {
+      "id": "eramex-wedding-02",
+      "src": "eram ex/25.eram ex wedding planner carousel/exp/export/eramex wedding carousel 02 v3.png"
+    },
+    {
+      "id": "eramex-motor-partner",
+      "src": "eram ex/40.eram ex post (motor partner)/exp/eramex post motor partner v2.png"
+    },
+    {
+      "id": "eramex-thumb-business",
+      "src": "eram ex/37.eram ex reels thumbnails/exp/export/eramex thumbnail 01_business.png"
+    },
+    {
+      "id": "eramex-thumb-office",
+      "src": "eram ex/37.eram ex reels thumbnails/exp/export/eramex thumbnail 03_office.png"
+    },
+    {
+      "id": "eramgroup-xray",
+      "src": "eram group/23.eram group post/exp/x-ray carousel final/05 eram group x-ray.png"
+    },
+    {
+      "id": "eramgroup-decisions",
+      "src": "eram group/23.eram group post/exp/eram group x-ray 04.png"
+    },
+    {
+      "id": "eurotec-quality",
+      "src": "eurotec/posts/video cover (1).png"
+    },
+    {
+      "id": "eurotec-supply",
+      "src": "eurotec/posts/post 03/vid cover.png"
+    },
+    {
+      "id": "eurotec-project",
+      "src": "eurotec/posts/post 04/post 04.png"
+    },
+    {
+      "id": "eurotec-20-years",
+      "src": "eurotec/1.post 01/exp/final/STORY 01.png"
+    },
+    {
+      "id": "erammedia-thumb-ads",
+      "src": "eram media/24.eram media thumbnail/exp/v5/EramMedia_why_ads_fail_thumbnail_v5.png"
+    },
+    {
+      "id": "erammedia-thumb-sales",
+      "src": "eram media/24.eram media thumbnail/exp/v5/EramMedia_content_sells_thumbnail_v5.png"
+    },
+    {
+      "id": "erammedia-cover-positioning",
+      "src": "eram media/reel covers/exp/brand-poistioning.png"
+    },
+    {
+      "id": "erammedia-cover-followers",
+      "src": "eram media/reel covers/exp/Fake Followers.png"
+    },
+    {
+      "id": "erammedia-calendar",
+      "src": "eram media/posts/post 01/1.png"
+    },
+    {
+      "id": "erammedia-logo-calligraphy",
+      "src": "eram media/Eram Media brand identity/EG logo concepts/09-calligraphy/eram-media-eg_09-calligraphy_sheet.png"
+    },
+    {
+      "id": "erammedia-logo-retro",
+      "src": "eram media/Eram Media brand identity/EG logo concepts/08-retro-script/eram-media-eg_08-retro-script_sheet.png"
+    },
+    {
+      "id": "alderweesh-post-01",
+      "src": "Al-Derweesh/posts/gird 01/POST 01.png"
+    },
+    {
+      "id": "alderweesh-post-02",
+      "src": "Al-Derweesh/posts/gird 01/POST 02.png"
+    },
+    {
+      "id": "alderweesh-post-03",
+      "src": "Al-Derweesh/posts/gird 01/POST 03.png"
+    },
+    {
+      "id": "basic-cup-identity",
+      "src": "Basic Cup/branding/Basic cup color palette-03.png"
+    },
+    {
+      "id": "motion-tales-goldfish",
+      "src": "tbm/moiton tales/03.goldfish memory/exp/goldfish memory - still.png"
+    },
+    {
+      "id": "motion-tales-tabs",
+      "src": "tbm/moiton tales/02.tab overload/exp/tab overload - still.png"
+    },
+    {
+      "id": "motion-tales-clouds",
+      "src": "tbm/moiton tales/01.head in the clouds/exp/head in the clouds - still.png"
+    }
+  ]
+}

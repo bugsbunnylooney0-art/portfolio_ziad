@@ -1,0 +1,364 @@
+{
+  "videos": {
+    "arcan-attraction": {
+      "width": 1080,
+      "height": 1080,
+      "duration": 5,
+      "sizeMB": 1.4
+    },
+    "arcan-calendar": {
+      "width": 1280,
+      "height": 720,
+      "duration": 35,
+      "sizeMB": 4.2
+    },
+    "arcan-cloud-rendering": {
+      "width": 1080,
+      "height": 1080,
+      "duration": 9,
+      "sizeMB": 0.4
+    },
+    "basic-cup-logo": {
+      "width": 720,
+      "height": 1280,
+      "duration": 8.2,
+      "sizeMB": 0.1
+    },
+    "burghr-cola": {
+      "width": 720,
+      "height": 1280,
+      "duration": 7.8,
+      "sizeMB": 1.1
+    },
+    "burghr-food": {
+      "width": 720,
+      "height": 1280,
+      "duration": 13.3,
+      "sizeMB": 1.8
+    },
+    "burghr-grand-opening": {
+      "width": 720,
+      "height": 1280,
+      "duration": 8,
+      "sizeMB": 0.8
+    },
+    "burghr-website": {
+      "width": 720,
+      "height": 1280,
+      "duration": 16.3,
+      "sizeMB": 2
+    },
+    "club-01": {
+      "width": 720,
+      "height": 1280,
+      "duration": 19.3,
+      "sizeMB": 6.4
+    },
+    "dars-online-logo": {
+      "width": 720,
+      "height": 1280,
+      "duration": 5.7,
+      "sizeMB": 0.2
+    },
+    "designer-home": {
+      "width": 720,
+      "height": 1280,
+      "duration": 23.7,
+      "sizeMB": 1.2
+    },
+    "el-santo-tacos-motion": {
+      "width": 720,
+      "height": 1280,
+      "duration": 6.4,
+      "sizeMB": 0.5
+    },
+    "elevate-aerial": {
+      "width": 720,
+      "height": 1280,
+      "duration": 26.5,
+      "sizeMB": 10.5
+    },
+    "elevate-site": {
+      "width": 1024,
+      "height": 1280,
+      "duration": 16.1,
+      "sizeMB": 2.2
+    },
+    "eramex-cities-routes": {
+      "width": 720,
+      "height": 1280,
+      "duration": 20,
+      "sizeMB": 2.6
+    },
+    "eramex-cross-section": {
+      "width": 720,
+      "height": 1280,
+      "duration": 14,
+      "sizeMB": 2.4
+    },
+    "eramex-eid": {
+      "width": 720,
+      "height": 1280,
+      "duration": 24.3,
+      "sizeMB": 3
+    },
+    "eramex-game": {
+      "width": 720,
+      "height": 1280,
+      "duration": 17,
+      "sizeMB": 0.9
+    },
+    "eramex-gta-mission": {
+      "width": 720,
+      "height": 1280,
+      "duration": 14,
+      "sizeMB": 1.7
+    },
+    "eramex-national-day": {
+      "width": 720,
+      "height": 1280,
+      "duration": 25.8,
+      "sizeMB": 2.8
+    },
+    "eramex-vsl": {
+      "width": 720,
+      "height": 1280,
+      "duration": 39.7,
+      "sizeMB": 4.6
+    },
+    "eramex-window-to-window": {
+      "width": 720,
+      "height": 1280,
+      "duration": 12,
+      "sizeMB": 1.4
+    },
+    "eramgroup-brands": {
+      "width": 720,
+      "height": 1280,
+      "duration": 20.9,
+      "sizeMB": 9.8
+    },
+    "eramgroup-new-year-2027": {
+      "width": 720,
+      "height": 1280,
+      "duration": 25,
+      "sizeMB": 1.4
+    },
+    "erammedia-cube-journey": {
+      "width": 720,
+      "height": 1280,
+      "duration": 23.7,
+      "sizeMB": 4.2
+    },
+    "erammedia-egypt-branding": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.5,
+      "sizeMB": 0.8
+    },
+    "erammedia-grunge-intro": {
+      "width": 720,
+      "height": 1280,
+      "duration": 27.5,
+      "sizeMB": 4.9
+    },
+    "eurotec-saviola": {
+      "width": 720,
+      "height": 1280,
+      "duration": 24.3,
+      "sizeMB": 1.9
+    },
+    "homeservice-gta-mission": {
+      "width": 720,
+      "height": 1280,
+      "duration": 46,
+      "sizeMB": 5.5
+    },
+    "homeservice-halloween": {
+      "width": 720,
+      "height": 1280,
+      "duration": 14.4,
+      "sizeMB": 1.2
+    },
+    "homeservice-peephole": {
+      "width": 720,
+      "height": 1280,
+      "duration": 16.5,
+      "sizeMB": 1.6
+    },
+    "marmar-logo": {
+      "width": 1280,
+      "height": 720,
+      "duration": 10,
+      "sizeMB": 0.1
+    },
+    "mascot-animation": {
+      "width": 720,
+      "height": 1280,
+      "duration": 9.3,
+      "sizeMB": 0.7
+    },
+    "mega-home-logo": {
+      "width": 1280,
+      "height": 720,
+      "duration": 4,
+      "sizeMB": 0.1
+    },
+    "nafisa": {
+      "width": 720,
+      "height": 1280,
+      "duration": 78.4,
+      "sizeMB": 9.3
+    },
+    "new-material": {
+      "width": 720,
+      "height": 1280,
+      "duration": 4.2,
+      "sizeMB": 0.6
+    },
+    "steed-reel": {
+      "width": 1280,
+      "height": 720,
+      "duration": 18.4,
+      "sizeMB": 1.4
+    },
+    "summer-is-here": {
+      "width": 720,
+      "height": 1280,
+      "duration": 6,
+      "sizeMB": 0.6
+    },
+    "tacos-boy-logo": {
+      "width": 800,
+      "height": 450,
+      "duration": 4.2,
+      "sizeMB": 0
+    },
+    "tbm-logo": {
+      "width": 720,
+      "height": 1280,
+      "duration": 5.6,
+      "sizeMB": 1
+    },
+    "tbm-shapes-motion": {
+      "width": 720,
+      "height": 1280,
+      "duration": 20,
+      "sizeMB": 1.5
+    }
+  },
+  "designs": {
+    "alderweesh-post-01": {
+      "width": 1080,
+      "height": 1350
+    },
+    "alderweesh-post-02": {
+      "width": 1080,
+      "height": 1350
+    },
+    "alderweesh-post-03": {
+      "width": 1080,
+      "height": 1350
+    },
+    "basic-cup-identity": {
+      "width": 1600,
+      "height": 1013
+    },
+    "eramex-motor-partner": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eramex-post-furniture": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eramex-post-reefer": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eramex-post-tow": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eramex-thumb-business": {
+      "width": 900,
+      "height": 1600
+    },
+    "eramex-thumb-office": {
+      "width": 900,
+      "height": 1600
+    },
+    "eramex-wedding-01": {
+      "width": 1080,
+      "height": 1440
+    },
+    "eramex-wedding-02": {
+      "width": 1080,
+      "height": 1440
+    },
+    "eramgroup-decisions": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eramgroup-xray": {
+      "width": 1080,
+      "height": 1350
+    },
+    "erammedia-calendar": {
+      "width": 1080,
+      "height": 1350
+    },
+    "erammedia-cover-followers": {
+      "width": 900,
+      "height": 1600
+    },
+    "erammedia-cover-positioning": {
+      "width": 900,
+      "height": 1600
+    },
+    "erammedia-logo-calligraphy": {
+      "width": 1600,
+      "height": 1600
+    },
+    "erammedia-logo-retro": {
+      "width": 1600,
+      "height": 1600
+    },
+    "erammedia-thumb-ads": {
+      "width": 1080,
+      "height": 1440
+    },
+    "erammedia-thumb-sales": {
+      "width": 1080,
+      "height": 1440
+    },
+    "eurotec-20-years": {
+      "width": 900,
+      "height": 1600
+    },
+    "eurotec-project": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eurotec-quality": {
+      "width": 1080,
+      "height": 1350
+    },
+    "eurotec-supply": {
+      "width": 1122,
+      "height": 1402
+    },
+    "motion-tales-clouds": {
+      "width": 900,
+      "height": 1600
+    },
+    "motion-tales-goldfish": {
+      "width": 900,
+      "height": 1600
+    },
+    "motion-tales-tabs": {
+      "width": 900,
+      "height": 1600
+    }
+  }
+}

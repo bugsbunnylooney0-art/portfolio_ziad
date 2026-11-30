@@ -1,0 +1,169 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+---
+
+<!--
+  One fullscreen viewer for the whole site. Any link with data-lb="<group>"
+  opens here instead of navigating; arrows / swipe move within its group.
+-->
+<dialog
+  data-lightbox
+  class="bg-ink/95 text-paper m-0 h-dvh max-h-none w-screen max-w-none p-0 backdrop:bg-transparent open:flex"
+  aria-label="Viewer"
+>
+  <div class="relative flex h-full w-full flex-col">
+    <header class="flex items-center justify-between gap-4 px-4 py-4 sm:px-8">
+      <div class="min-w-0">
+        <p class="text-accent truncate text-xs font-semibold tracking-[0.2em] uppercase rtl:tracking-normal" data-lb-meta></p>
+        <h2 class="truncate text-lg font-semibold sm:text-2xl" data-lb-title></h2>
+      </div>
+      <div class="flex shrink-0 items-center gap-2">
+        <span class="text-mute me-2 hidden font-mono text-xs sm:inline" data-lb-count></span>
+        <a href="#" data-lb-link class="border-line hover:border-paper hidden rounded-full border px-4 py-2 text-sm sm:inline-block">
+          {t('project.details')} <span class="inline-block rtl:-scale-x-100">→</span>
+        </a>
+        <button type="button" data-lb-close class="bg-paper text-ink grid size-11 place-items-center rounded-full" aria-label={t('lb.close')}>
+          <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="relative flex min-h-0 flex-1 items-center justify-center px-4 pb-6 sm:px-24" data-lb-stage></div>
+
+    <button type="button" data-lb-prev class="border-line hover:bg-paper hover:text-ink absolute top-1/2 hidden size-14 -translate-y-1/2 place-items-center rounded-full border transition-colors sm:grid start-6" aria-label={t('lb.prev')}>
+      <svg viewBox="0 0 24 24" class="size-5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+    </button>
+    <button type="button" data-lb-next class="border-line hover:bg-paper hover:text-ink absolute top-1/2 hidden size-14 -translate-y-1/2 place-items-center rounded-full border transition-colors sm:grid end-6" aria-label={t('lb.next')}>
+      <svg viewBox="0 0 24 24" class="size-5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+    </button>
+  </div>
+</dialog>
+
+<script>
+  import { gsap } from 'gsap';
+
+  const dialog = document.querySelector<HTMLDialogElement>('[data-lightbox]')!;
+  const stage = dialog.querySelector<HTMLElement>('[data-lb-stage]')!;
+  const titleEl = dialog.querySelector<HTMLElement>('[data-lb-title]')!;
+  const metaEl = dialog.querySelector<HTMLElement>('[data-lb-meta]')!;
+  const countEl = dialog.querySelector<HTMLElement>('[data-lb-count]')!;
+  const link = dialog.querySelector<HTMLAnchorElement>('[data-lb-link]')!;
+  const rtl = document.documentElement.dir === 'rtl';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let items: HTMLElement[] = [];
+  let index = 0;
+  let opener: HTMLElement | null = null;
+
+  const visible = (el: HTMLElement) => !el.closest('[hidden]');
+
+  function render(dir = 0) {
+    const el = items[index];
+    const d = el.dataset;
+    stage.querySelectorAll('video').forEach((v) => v.pause());
+    stage.innerHTML = '';
+
+    const ratio = Number(d.lbRatio) || 16 / 9;
+    const box = document.createElement('div');
+    box.className = 'relative max-h-full max-w-full overflow-hidden rounded-lg bg-black shadow-2xl';
+    box.style.aspectRatio = String(ratio);
+    box.style.height = ratio < 1 ? '100%' : 'auto';
+    box.style.width = ratio < 1 ? 'auto' : 'min(100%, 1400px)';
+
+    if (d.lbKind === 'image') {
+      const img = document.createElement('img');
+      img.src = d.lbSrc!;
+      img.alt = d.lbTitle ?? '';
+      img.className = 'size-full object-contain';
+      box.appendChild(img);
+    } else if (d.lbKind === 'file') {
+      const v = document.createElement('video');
+      v.src = d.lbSrc!;
+      if (d.lbPoster) v.poster = d.lbPoster;
+      v.controls = true;
+      v.autoplay = true;
+      v.playsInline = true;
+      v.className = 'size-full object-contain';
+      box.appendChild(v);
+      v.play().catch(() => {});
+    } else {
+      const f = document.createElement('iframe');
+      f.src = d.lbSrc!;
+      f.title = d.lbTitle ?? '';
+      f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      f.allowFullscreen = true;
+      f.className = 'absolute inset-0 size-full';
+      box.appendChild(f);
+    }
+    stage.appendChild(box);
+
+    titleEl.textContent = d.lbTitle ?? '';
+    metaEl.textContent = d.lbMeta ?? '';
+    countEl.textContent = `${String(index + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}`;
+    link.hidden = !d.lbHref;
+    link.classList.toggle('sm:inline-block', !!d.lbHref);
+    if (d.lbHref) link.href = d.lbHref;
+
+    if (!reduce) {
+      const from = dir === 0 ? { scale: 0.92, autoAlpha: 0 } : { x: (rtl ? -dir : dir) * 80, autoAlpha: 0 };
+      gsap.fromTo(box, from, { x: 0, scale: 1, autoAlpha: 1, duration: 0.6, ease: 'expo.out' });
+    }
+  }
+
+  function open(el: HTMLElement) {
+    const group = el.dataset.lb!;
+    items = [...document.querySelectorAll<HTMLElement>(`[data-lb="${group}"]`)].filter(visible);
+    index = Math.max(0, items.indexOf(el));
+    opener = el;
+    dialog.showModal();
+    document.documentElement.classList.add('lenis-stopped');
+    render();
+  }
+
+  function close() {
+    stage.querySelectorAll('video').forEach((v) => v.pause());
+    stage.innerHTML = '';
+    if (dialog.open) dialog.close();
+  }
+
+  dialog.addEventListener('close', () => {
+    stage.innerHTML = '';
+    document.documentElement.classList.remove('lenis-stopped');
+    opener?.focus({ preventScroll: true });
+  });
+
+  const step = (n: number) => {
+    index = (index + n + items.length) % items.length;
+    render(n);
+  };
+
+  document.addEventListener('click', (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-lb]');
+    if (!el || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    open(el);
+  });
+  dialog.querySelector('[data-lb-close]')!.addEventListener('click', close);
+  dialog.querySelector('[data-lb-prev]')!.addEventListener('click', () => step(-1));
+  dialog.querySelector('[data-lb-next]')!.addEventListener('click', () => step(1));
+  // Click on the empty area around the media closes the viewer.
+  stage.addEventListener('click', (e) => e.target === stage && close());
+  dialog.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') step(rtl ? -1 : 1);
+    if (e.key === 'ArrowLeft') step(rtl ? 1 : -1);
+  });
+
+  // Swipe on touch screens
+  let sx = 0;
+  stage.addEventListener('touchstart', (e) => (sx = e.touches[0].clientX), { passive: true });
+  stage.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 60) step((dx < 0 ? 1 : -1) * (rtl ? -1 : 1));
+  });
+</script>

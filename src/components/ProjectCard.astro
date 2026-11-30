@@ -1,0 +1,89 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import type { ProjectWithMedia } from '../lib/projects';
+import { formatDuration } from '../lib/video';
+
+interface Props {
+  project: ProjectWithMedia;
+  lang: Lang;
+  index: number;
+  eager?: boolean;
+}
+const { project, lang, index, eager = false } = Astro.props;
+const t = useT(lang);
+const d = project.data;
+const duration = formatDuration(project.duration);
+const href = `/${lang}/work/${project.id}/`;
+---
+
+<li data-card data-category={d.category} data-reveal class="group mb-5 break-inside-avoid sm:mb-6">
+  <a
+    href={href}
+    data-cursor="play"
+    data-lb="reels"
+    data-lb-kind={project.player.kind}
+    data-lb-src={project.player.src}
+    data-lb-poster={project.cover}
+    data-lb-title={d.title[lang]}
+    data-lb-meta={`${d.client[lang]} · ${t(`cat.${d.category}`)} · ${d.year}`}
+    data-lb-href={href}
+    data-lb-ratio={project.ratio}
+    class="block"
+    aria-label={`${d.title[lang]} — ${t('work.view')}`}
+  >
+    <div
+      data-tilt
+      class="from-ink-3 to-accent/25 relative overflow-hidden rounded-lg bg-gradient-to-br transition-[border-radius] duration-500 group-hover:rounded-2xl"
+      style={`aspect-ratio:${project.ratio}`}
+    >
+      {
+        project.cover && (
+          <img
+            src={project.cover}
+            alt=""
+            loading={eager ? 'eager' : 'lazy'}
+            decoding="async"
+            onerror="this.remove()"
+            referrerpolicy="no-referrer"
+            class="absolute inset-0 size-full object-cover transition-transform duration-700 ease-[var(--ease-cine)] group-hover:scale-105"
+          />
+        )
+      }
+      {
+        project.preview && (
+          <video
+            data-card-video
+            data-src={project.preview}
+            muted
+            loop
+            playsinline
+            preload="none"
+            class="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-500"
+          />
+        )
+      }
+      <div class="from-ink/90 via-ink/0 absolute inset-0 bg-gradient-to-t to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100"></div>
+
+      <span class="bg-ink/60 absolute top-3 rounded-full px-2.5 py-1 font-mono text-[11px] backdrop-blur start-3">
+        {String(index + 1).padStart(2, '0')}
+      </span>
+      {
+        duration && (
+          <span class="bg-ink/60 absolute top-3 rounded-full px-2.5 py-1 font-mono text-[11px] backdrop-blur end-3">
+            {duration}
+          </span>
+        )
+      }
+
+      <div class="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+        <p class="text-accent text-[11px] font-semibold tracking-[0.2em] uppercase rtl:tracking-normal">
+          {d.client[lang]}
+        </p>
+        <h3 class="mt-1 text-xl leading-tight font-semibold sm:text-2xl">{d.title[lang]}</h3>
+        <p class="text-paper/70 mt-2 max-h-0 overflow-hidden text-sm opacity-0 transition-all duration-500 group-hover:max-h-24 group-hover:opacity-100">
+          {d.summary[lang]}
+        </p>
+      </div>
+    </div>
+  </a>
+</li>

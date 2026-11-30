@@ -1,0 +1,69 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import type { ProjectWithMedia } from '../lib/projects';
+
+interface Props {
+  project: ProjectWithMedia;
+  lang: Lang;
+}
+const { project, lang } = Astro.props;
+const t = useT(lang);
+const title = project.data.title[lang];
+const { player, cover, ratio } = project;
+const vertical = ratio < 1;
+---
+
+<div
+  class:list={['bg-ink-3 relative mx-auto overflow-hidden rounded-lg', vertical ? 'h-[80svh] max-w-full' : 'w-full']}
+  style={`aspect-ratio:${ratio}`}
+  data-project-media
+>
+  {
+    player.kind === 'file' ? (
+      <video
+        src={player.src}
+        poster={cover ?? undefined}
+        controls
+        playsinline
+        preload="metadata"
+        class="size-full object-contain"
+        aria-label={title}
+      />
+    ) : (
+      <div data-embed class="absolute inset-0">
+        {cover && <img src={cover} alt="" class="absolute inset-0 size-full object-cover" />}
+        <button
+          type="button"
+          data-play
+          data-src={player.src}
+          data-title={title}
+          data-cursor="play"
+          class="group absolute inset-0 grid place-items-center"
+          aria-label={`${t('project.play')}: ${title}`}
+        >
+          <span class="bg-accent text-ink grid size-20 place-items-center rounded-full transition-transform duration-500 group-hover:scale-110 sm:size-28">
+            <svg viewBox="0 0 24 24" class="size-8 translate-x-0.5 sm:size-10" fill="currentColor" aria-hidden="true">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </span>
+        </button>
+      </div>
+    )
+  }
+</div>
+
+<script>
+  // Facade for YouTube/Vimeo: load the player only on click.
+  document.querySelectorAll<HTMLButtonElement>('[data-play]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = btn.dataset.src!;
+      iframe.title = btn.dataset.title!;
+      iframe.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      iframe.allowFullscreen = true;
+      iframe.className = 'absolute inset-0 size-full';
+      btn.closest('[data-embed]')!.appendChild(iframe);
+      btn.remove();
+    });
+  });
+</script>

@@ -1,0 +1,138 @@
+---
+import { CATEGORIES } from '../content.config';
+import { useT, type Lang } from '../i18n/ui';
+import { getProjects } from '../lib/projects';
+import ProjectCard from './ProjectCard.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const projects = await getProjects();
+const filters = [
+  { key: 'all', label: t('work.all') },
+  ...CATEGORIES.map((c) => ({ key: c, label: t(`cat.${c}`) })),
+];
+---
+
+<section id="work" class="container-x scroll-mt-20 py-24 sm:py-36">
+  <div class="mb-12 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+    <div>
+      <p class="eyebrow mb-4" data-reveal>{t('work.eyebrow')}</p>
+      <h2 class="display text-6xl sm:text-8xl lg:text-9xl" data-split>{t('work.title')}</h2>
+      <p class="text-mute mt-5 hidden sm:block" data-reveal>{t('work.hoverHint')}</p>
+    </div>
+    <div role="group" aria-label={t('work.eyebrow')} class="flex flex-wrap gap-2" data-reveal>
+      {
+        filters.map((f, i) => (
+          <button
+            type="button"
+            data-filter={f.key}
+            data-magnetic
+            aria-pressed={i === 0 ? 'true' : 'false'}
+            class="border-line hover:border-paper aria-pressed:bg-paper aria-pressed:text-ink aria-pressed:border-paper rounded-full border px-4 py-2 text-sm transition-colors"
+          >
+            {f.label}
+            <span class="ms-1 text-xs opacity-50">
+              {f.key === 'all' ? projects.length : projects.filter((p) => p.data.category === f.key).length}
+            </span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <ul class="columns-2 gap-5 sm:gap-6 lg:columns-3 xl:columns-4" data-grid>
+    {projects.map((p, i) => <ProjectCard project={p} lang={lang} index={i} eager={i < 4} />)}
+  </ul>
+  <p class="text-mute py-20 text-center" data-empty hidden>{t('work.empty')}</p>
+</section>
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  // ---- Filters -------------------------------------------------------------
+  function apply(filter: string) {
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
+    const show = cards.filter((c) => filter === 'all' || c.dataset.category === filter);
+
+    const swap = () => {
+      cards.forEach((c) => (c.hidden = !show.includes(c)));
+      empty.hidden = show.length > 0;
+      ScrollTrigger.refresh();
+      if (reduce) return gsap.set(show, { autoAlpha: 1 });
+      gsap.fromTo(
+        show,
+        { autoAlpha: 0, y: 40, scale: 0.96 },
+        { autoAlpha: 1, y: 0, scale: 1, duration: 0.7, stagger: 0.05, ease: 'power3.out' },
+      );
+    };
+    const visible = cards.filter((c) => !c.hidden);
+    if (reduce || !visible.length) swap();
+    else gsap.to(visible, { autoAlpha: 0, y: -12, duration: 0.22, stagger: 0.015, onComplete: swap });
+
+    const url = new URL(location.href);
+    if (filter === 'all') url.searchParams.delete('filter');
+    else url.searchParams.set('filter', filter);
+    history.replaceState(null, '', url);
+  }
+  buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.filter!)));
+  const initial = new URL(location.href).searchParams.get('filter');
+  if (initial && [...buttons].some((b) => b.dataset.filter === initial)) apply(initial);
+
+  // ---- Hover / in-view previews -------------------------------------------
+  const play = (v: HTMLVideoElement) => {
+    if (!v.src) v.src = v.dataset.src!;
+    v.play()
+      .then(() => v.classList.remove('opacity-0'))
+      .catch(() => {});
+  };
+  const stop = (v: HTMLVideoElement) => {
+    v.pause();
+    v.classList.add('opacity-0');
+  };
+
+  cards.forEach((card) => {
+    const video = card.querySelector<HTMLVideoElement>('[data-card-video]');
+    const tilt = card.querySelector<HTMLElement>('[data-tilt]')!;
+    if (finePointer) {
+      card.addEventListener('mouseenter', () => video && play(video));
+      card.addEventListener('mouseleave', () => {
+        video && stop(video);
+        gsap.to(tilt, { rotationX: 0, rotationY: 0, duration: 0.8, ease: 'power3.out' });
+      });
+      // Subtle 3D tilt that follows the cursor
+      if (!reduce) {
+        gsap.set(tilt, { transformPerspective: 900 });
+        card.addEventListener('mousemove', (e) => {
+          const r = tilt.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          gsap.to(tilt, { rotationY: x * 8, rotationX: y * -8, duration: 0.6, ease: 'power3.out' });
+        });
+      }
+    }
+  });
+
+  // On touch screens, play the preview of whatever card is in the middle of the screen.
+  if (!finePointer && !reduce) {
+    const io = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          const v = e.target.querySelector<HTMLVideoElement>('[data-card-video]');
+          if (!v) return;
+          e.isIntersecting ? play(v) : stop(v);
+        }),
+      { rootMargin: '-35% 0px -35% 0px' },
+    );
+    cards.forEach((c) => io.observe(c));
+  }
+</script>

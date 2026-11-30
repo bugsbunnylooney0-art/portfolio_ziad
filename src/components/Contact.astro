@@ -1,0 +1,61 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import { site } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const c = site.contact;
+const channels = [
+  { label: t('contact.email'), value: c.email, href: `mailto:${c.email}` },
+  { label: t('contact.whatsapp'), value: `+${c.whatsapp.slice(0, 2)} ${c.whatsapp.slice(2, 5)} ${c.whatsapp.slice(5, 8)} ${c.whatsapp.slice(8)}`, href: `https://wa.me/${c.whatsapp}` },
+  { label: t('contact.vimeo'), value: `vimeo.com/${c.vimeo}`, href: `https://vimeo.com/${c.vimeo}` },
+  { label: t('contact.behance'), value: `behance.net/${c.behance}`, href: `https://www.behance.net/${c.behance}` },
+];
+---
+
+<section id="contact" class="bg-accent text-ink scroll-mt-20 py-24 sm:py-36">
+  <div class="container-x">
+    <p class="mb-4 text-xs font-semibold tracking-[0.25em] uppercase rtl:text-sm rtl:tracking-normal" data-reveal>
+      {t('contact.eyebrow')}
+    </p>
+    <h2 class="display max-w-6xl text-6xl sm:text-8xl lg:text-[9rem]" data-split>{t('contact.title')}</h2>
+    <p class="mt-8 max-w-xl text-lg sm:text-xl" data-reveal>{t('contact.body')}</p>
+
+    <a
+      href={`mailto:${c.email}`}
+      class="display mt-12 inline-block text-4xl break-all underline decoration-2 underline-offset-8 hover:decoration-[6px] sm:text-6xl lg:text-7xl rtl:font-sans rtl:font-black"
+      dir="ltr"
+      data-reveal>{c.email}</a
+    >
+
+    <ul class="border-ink/20 mt-16 grid border-t sm:grid-cols-2 lg:grid-cols-4">
+      {
+        channels.map((ch) => (
+          <li class="border-ink/20 border-b sm:odd:border-e lg:border-e lg:last:border-e-0" data-reveal>
+            <a
+              href={ch.href}
+              target={ch.href.startsWith('http') ? '_blank' : undefined}
+              rel={ch.href.startsWith('http') ? 'noopener' : undefined}
+              class="group hover:bg-ink hover:text-accent flex items-center justify-between gap-4 p-6 transition-colors"
+            >
+              <span>
+                <span class="block text-xs font-semibold tracking-widest uppercase opacity-60 rtl:tracking-normal">
+                  {ch.label}
+                </span>
+                <span class="mt-1 block text-lg font-semibold" dir="ltr">
+                  {ch.value}
+                </span>
+              </span>
+              <span class="text-2xl transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" aria-hidden="true">
+                ↗
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

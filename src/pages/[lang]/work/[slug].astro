@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import VideoEmbed from '../../../components/VideoEmbed.astro';
+import { LANGS, useT, type Lang } from '../../../i18n/ui';
+import { getProjects } from '../../../lib/projects';
+import { isoDuration, watchUrl, type Video } from '../../../lib/video';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return LANGS.flatMap((lang) =>
+    projects.map((project, i) => ({
+      params: { lang, slug: project.id },
+      props: { project, next: projects[(i + 1) % projects.length] },
+    })),
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { project, next } = Astro.props;
+const t = useT(lang);
+const d = project.data;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: d.title[lang],
+  description: d.summary[lang],
+  thumbnailUrl: project.cover ? new URL(project.cover, Astro.site).href : undefined,
+  uploadDate: `${d.year}-01-01`,
+  duration: isoDuration(project.duration),
+  ...(project.player.kind === 'file'
+    ? { contentUrl: new URL(project.player.src, Astro.site).href }
+    : { embedUrl: project.player.src, url: watchUrl(d.video as Video) }),
+  creator: { '@type': 'Person', name: 'Ziad Karama' },
+};
+
+const facts = [
+  { label: t('project.client'), value: d.client[lang] },
+  { label: t('project.role'), value: d.role[lang] },
+  { label: t('project.category'), value: t(`cat.${d.category}`) },
+  { label: t('project.year'), value: String(d.year) },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  title={d.title[lang]}
+  description={d.summary[lang]}
+  image={project.cover}
+  type="video.other"
+  jsonLd={jsonLd}
+>
+  <article class="pt-28 sm:pt-36">
+    <div class="container-x">
+      <a href={`/${lang}/#work`} class="text-mute hover:text-paper link-underline text-sm" data-reveal>
+        <span class="inline-block rtl:-scale-x-100" aria-hidden="true">←</span>
+        {t('project.back')}
+      </a>
+      <p class="eyebrow mt-10 mb-4" data-reveal>{t(`cat.${d.category}`)}</p>
+      <h1 class="display max-w-6xl text-6xl sm:text-8xl lg:text-9xl" data-split>{d.title[lang]}</h1>
+      <p class="text-paper/75 mt-8 max-w-2xl text-xl sm:text-2xl" data-reveal>{d.summary[lang]}</p>
+    </div>
+
+    <div class="container-x mt-14 sm:mt-20">
+      <VideoEmbed project={project} lang={lang} />
+    </div>
+
+    <div class="container-x grid gap-14 py-20 sm:py-28 lg:grid-cols-[1fr_1.4fr] lg:gap-24">
+      <dl class="border-line grid grid-cols-2 gap-x-6 gap-y-8 self-start border-t pt-8">
+        {
+          facts.map((f) => (
+            <div data-reveal>
+              <dt class="eyebrow mb-2">{f.label}</dt>
+              <dd class="text-lg">{f.value}</dd>
+            </div>
+          ))
+        }
+        <div class="col-span-2" data-reveal>
+          <dt class="eyebrow mb-3">{t('project.tools')}</dt>
+          <dd>
+            <ul class="flex flex-wrap gap-2">
+              {
+                d.tools.map((tool) => (
+                  <li class="border-line rounded-full border px-4 py-1.5 text-sm" dir="ltr">
+                    {tool}
+                  </li>
+                ))
+              }
+            </ul>
+          </dd>
+        </div>
+      </dl>
+      <div class="text-paper/80 text-lg leading-relaxed sm:text-xl" data-reveal>
+        <p>{d.description[lang]}</p>
+      </div>
+    </div>
+
+    <a
+      href={`/${lang}/work/${next.id}/`}
+      class="group border-line relative block overflow-hidden border-t"
+    >
+      {
+        next.cover && (
+          <img
+            src={next.cover}
+            alt=""
+            loading="lazy"
+            class="absolute inset-0 size-full object-cover opacity-20 grayscale transition-all duration-700 group-hover:scale-105 group-hover:opacity-40 group-hover:grayscale-0"
+          />
+        )
+      }
+      <div class="container-x relative py-20 sm:py-32">
+        <p class="eyebrow mb-4">{t('project.next')}</p>
+        <p class="display group-hover:text-accent text-5xl transition-colors sm:text-8xl">
+          {next.data.title[lang]}
+          <span class="inline-block transition-transform group-hover:translate-x-3 rtl:-scale-x-100 rtl:group-hover:-translate-x-3" aria-hidden="true">→</span>
+        </p>
+      </div>
+    </a>
+  </article>
+</BaseLayout>

@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0b0b0c;
+  --color-ink-2: #141416;
+  --color-ink-3: #1d1d21;
+  --color-paper: #f1ede6;
+  --color-mute: #8d8a85;
+  --color-line: rgb(241 237 230 / 0.12);
+  --color-accent: #ff4a1c;
+
+  --font-display: 'Anton', 'Cairo Variable', 'Impact', sans-serif;
+  --font-sans: 'Inter Variable', 'Cairo Variable', system-ui, sans-serif;
+
+  --ease-cine: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arabic: Anton has no Arabic glyphs, so use Cairo at its heaviest weight. */
+html[lang='ar'] {
+  --font-display: 'Cairo Variable', sans-serif;
+  --font-sans: 'Cairo Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ink text-paper font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    @apply bg-accent text-ink;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  img,
+  iframe {
+    display: block;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    line-height: 0.88;
+    letter-spacing: -0.01em;
+  }
+  html[lang='ar'] .display {
+    text-transform: none;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: 0;
+  }
+
+  .eyebrow {
+    @apply text-accent text-xs font-semibold tracking-[0.25em] uppercase;
+  }
+  html[lang='ar'] .eyebrow {
+    @apply text-sm tracking-normal;
+  }
+
+  .container-x {
+    @apply mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-12;
+  }
+
+  .link-underline {
+    background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0 1px;
+    transition: background-size 0.5s var(--ease-cine);
+  }
+  html[dir='rtl'] .link-underline {
+    background-position: 100% 100%;
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  /* Film grain over the whole site */
+  .grain {
+    pointer-events: none;
+    position: fixed;
+    inset: -50%;
+    z-index: 60;
+    opacity: 0.07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    animation: grain 0.8s steps(4) infinite;
+  }
+  @keyframes grain {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(-3%, 2%); }
+    50% { transform: translate(2%, -3%); }
+    75% { transform: translate(-2%, -1%); }
+    100% { transform: translate(1%, 3%); }
+  }
+
+  /* Clients marquee */
+  .marquee {
+    mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  }
+  .marquee-track {
+    animation: marquee 40s linear infinite;
+  }
+  html[dir='rtl'] .marquee-track {
+    animation-name: marquee-rtl;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes marquee-rtl {
+    to { transform: translateX(50%); }
+  }
+
+  /* Hero background video: always cover the viewport at 16:9 */
+  .video-cover {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100vw, 177.78vh);
+    height: max(100vh, 56.25vw);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    border: 0;
+  }
+}
+
+/* Custom cursor replaces the native one, except inside the fullscreen viewer
+   (a <dialog> sits above everything, including the custom cursor). */
+html.has-cursor body,
+html.has-cursor body a,
+html.has-cursor body button {
+  cursor: none;
+}
+html.has-cursor dialog,
+html.has-cursor dialog * {
+  cursor: auto;
+}
+html.has-cursor dialog a,
+html.has-cursor dialog button {
+  cursor: pointer;
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Elements animated by GSAP start hidden only when JS + motion are on,
+   so the page is fully readable without JavaScript. */
+html.js-motion [data-reveal] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain,
+  .marquee-track {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,61 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+import { site } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+---
+
+<section id="experience" class="bg-ink-2 scroll-mt-20 py-24 sm:py-36">
+  <div class="container-x grid gap-14 lg:grid-cols-[1fr_1.6fr] lg:gap-24">
+    <div class="lg:sticky lg:top-28 lg:self-start">
+      <p class="eyebrow mb-4" data-reveal>{t('exp.eyebrow')}</p>
+      <h2 class="display text-6xl sm:text-8xl" data-split>{t('exp.title')}</h2>
+    </div>
+
+    <ol class="border-line relative border-s ps-8 sm:ps-12" data-timeline>
+      <span
+        class="bg-accent absolute top-0 -start-px block h-full w-0.5 origin-top scale-y-0"
+        aria-hidden="true"
+        data-timeline-line></span>
+      {
+        site.experience.map((job, i) => (
+          <li class="group relative pb-12 last:pb-0" data-reveal>
+            <span
+              class:list={[
+                'border-ink-2 absolute top-1.5 -start-[calc(2rem+7px)] size-3.5 rounded-full border-2 sm:-start-[calc(3rem+7px)]',
+                i === 0 ? 'bg-accent' : 'bg-mute group-hover:bg-accent transition-colors',
+              ]}
+              aria-hidden="true"
+            />
+            <p class="text-mute font-mono text-xs tracking-wider">{job.period[lang]}</p>
+            <h3 class="mt-2 text-2xl font-semibold sm:text-3xl">{job.role[lang]}</h3>
+            <p class="text-accent mt-1 font-semibold" dir="ltr">{job.company}</p>
+            <p class="text-paper/70 mt-3 max-w-2xl leading-relaxed">{job.body[lang]}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+  gsap.registerPlugin(ScrollTrigger);
+
+  // The timeline line draws itself as you scroll.
+  const line = document.querySelector('[data-timeline-line]');
+  if (line && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    gsap.to(line, {
+      scaleY: 1,
+      ease: 'none',
+      scrollTrigger: { trigger: '[data-timeline]', start: 'top 70%', end: 'bottom 70%', scrub: true },
+    });
+  } else if (line) {
+    (line as HTMLElement).style.transform = 'scaleY(1)';
+  }
+</script>

@@ -1,0 +1,93 @@
+---
+import { useT, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+---
+
+<!-- Custom cursor (mouse only). Elements with data-cursor="play|view|drag" show a label. -->
+<div
+  data-cursor-root
+  data-label-play={t('cursor.play')}
+  data-label-view={t('cursor.view')}
+  data-label-drag={t('cursor.drag')}
+  class="pointer-events-none fixed top-0 left-0 z-[80] hidden"
+  aria-hidden="true"
+>
+  <div data-cursor-dot class="bg-accent absolute size-2 -translate-x-1/2 -translate-y-1/2 rounded-full"></div>
+  <div
+    data-cursor-ring
+    class="border-paper/50 text-ink absolute grid size-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border text-[11px] font-bold tracking-widest uppercase transition-[width,height,background-color,border-color] duration-300 ease-[var(--ease-cine)]"
+  >
+    <span data-cursor-label class="opacity-0 transition-opacity duration-200"></span>
+  </div>
+</div>
+
+<style>
+  [data-cursor-root].is-label [data-cursor-ring] {
+    width: 5.5rem;
+    height: 5.5rem;
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+  [data-cursor-root].is-label [data-cursor-label] {
+    opacity: 1;
+  }
+  [data-cursor-root].is-link [data-cursor-ring] {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-color: var(--color-accent);
+  }
+  [data-cursor-root].is-down [data-cursor-ring] {
+    scale: 0.85;
+  }
+</style>
+
+<script>
+  import { gsap } from 'gsap';
+
+  const root = document.querySelector<HTMLElement>('[data-cursor-root]')!;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  // The cursor only moves when the visitor moves the mouse, so it stays on with reduced motion.
+  if (fine) {
+    root.classList.remove('hidden');
+    document.documentElement.classList.add('has-cursor');
+    const dot = root.querySelector<HTMLElement>('[data-cursor-dot]')!;
+    const ring = root.querySelector<HTMLElement>('[data-cursor-ring]')!;
+    const label = root.querySelector<HTMLElement>('[data-cursor-label]')!;
+    const dx = gsap.quickTo(dot, 'x', { duration: 0.08 });
+    const dy = gsap.quickTo(dot, 'y', { duration: 0.08 });
+    const rx = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3.out' });
+    const ry = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3.out' });
+
+    window.addEventListener('mousemove', (e) => {
+      dx(e.clientX);
+      dy(e.clientY);
+      rx(e.clientX);
+      ry(e.clientY);
+
+      const target = e.target as HTMLElement;
+      const labeled = target.closest<HTMLElement>('[data-cursor]');
+      const link = target.closest('a, button, [role="button"], input, label');
+      if (labeled) {
+        label.textContent = root.dataset[`label${cap(labeled.dataset.cursor!)}`] ?? '';
+        root.classList.add('is-label');
+        root.classList.remove('is-link');
+      } else {
+        root.classList.remove('is-label');
+        root.classList.toggle('is-link', !!link);
+      }
+    });
+    window.addEventListener('mousedown', () => root.classList.add('is-down'));
+    window.addEventListener('mouseup', () => root.classList.remove('is-down'));
+    document.addEventListener('mouseleave', () => gsap.to(root, { autoAlpha: 0, duration: 0.2 }));
+    document.addEventListener('mouseenter', () => gsap.to(root, { autoAlpha: 1, duration: 0.2 }));
+  }
+
+  function cap(s: string) {
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+</script>

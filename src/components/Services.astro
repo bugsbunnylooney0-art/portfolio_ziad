@@ -1,0 +1,34 @@
+---
+import { useT, type Lang, type UIKey } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const services = ['motion', 'anim', 'edit', 'brand'] as const;
+---
+
+<section id="services" class="scroll-mt-20 py-24 sm:py-36">
+  <div class="container-x">
+    <p class="eyebrow mb-4" data-reveal>{t('services.eyebrow')}</p>
+    <h2 class="display mb-14 text-6xl sm:text-8xl lg:text-9xl" data-split>{t('services.title')}</h2>
+    <ol class="border-line border-t">
+      {
+        services.map((s, i) => (
+          <li
+            class="group border-line relative isolate grid gap-4 overflow-hidden border-b py-8 sm:grid-cols-[6rem_1fr_1.2fr] sm:items-baseline sm:gap-8 sm:px-4 sm:py-10"
+            data-reveal
+          >
+            <span class="bg-accent absolute inset-0 -z-10 origin-bottom scale-y-0 transition-transform duration-500 ease-[var(--ease-cine)] group-hover:scale-y-100" aria-hidden="true" />
+            <span class="text-accent group-hover:text-ink font-mono text-sm transition-colors">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="display group-hover:text-ink text-4xl transition-colors sm:text-5xl">
+              {t(`services.${s}.title` as UIKey)}
+            </h3>
+            <p class="text-paper/70 group-hover:text-ink/80 max-w-md text-base transition-colors sm:text-lg">{t(`services.${s}.body` as UIKey)}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

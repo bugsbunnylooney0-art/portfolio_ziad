@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { useT } from '../i18n/ui';
+
+const t = useT('en');
+---
+
+<BaseLayout lang="en" title="404" noindex>
+  <section class="container-x flex min-h-svh flex-col justify-center py-32">
+    <p class="eyebrow mb-4">404</p>
+    <h1 class="display text-7xl sm:text-9xl">{t('404.title')}</h1>
+    <p class="text-mute mt-6 text-xl">{t('404.body')} · <span lang="ar" dir="rtl">هذه الصفحة غير موجودة.</span></p>
+    <div class="mt-10 flex gap-3">
+      <a href="/en/" class="bg-accent text-ink rounded-full px-6 py-3 font-semibold">{t('404.home')}</a>
+      <a href="/ar/" class="border-line rounded-full border px-6 py-3 font-semibold" lang="ar">الرئيسية</a>
+    </div>
+  </section>
+</BaseLayout>
