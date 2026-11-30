@@ -26,7 +26,7 @@ The originals stay in `E:\Ziad Work`. `npm run media` reads `media/sources.json`
 - a 720p H.264 video with sound, a 6-second muted preview loop and a poster frame
 - WebP design images (full size + thumbnail)
 
-Output goes to `public/media/` (git-ignored, ~60 MB). Needs ffmpeg on PATH.
+Output goes to `public/media/` (~110 MB, committed to the repo so a GitHub → Vercel deploy works with no extra setup). Needs ffmpeg on PATH.
 
 **To add a video:**
 1. Add `{ "id": "my-new-video", "src": "client/project/exp/v3/final.mp4" }` to `media/sources.json`
@@ -71,7 +71,7 @@ Builds locally (media included) and uploads to Vercel. The first run asks you to
 2. `npm run media:upload` uploads `public/media` and writes `MEDIA_BASE_URL` to `.env`
 3. `npm run deploy:prod` makes a small deployment, with videos served from Blob
 
-**From GitHub:** push the repo, import it on Vercel, and add `MEDIA_BASE_URL` and `SITE_URL` under Project → Settings → Environment Variables (do step 2 above first).
+**From GitHub (easiest):** on vercel.com → Add New → Project → import `portfolio_ziad`. Astro is detected automatically and the media is already in the repo. Optionally add `SITE_URL` under Project → Settings → Environment Variables. Every push to `main` redeploys.
 
 ## Edit the text
 

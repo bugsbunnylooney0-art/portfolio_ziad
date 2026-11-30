@@ -3,9 +3,6 @@ dist/
 .astro/
 .vercel/
 
-# processed media (rebuilt by `npm run media`, hosted on Vercel Blob)
-public/media/
-
 # dependencies
 node_modules/
 
